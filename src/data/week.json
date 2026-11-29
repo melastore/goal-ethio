@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T02:58:03.812Z",
+  "generatedAt": "2026-11-29T11:24:41.222Z",
   "weekStart": "2026-11-23",
   "fixtures": [
     {
@@ -1529,21 +1529,6 @@
         },
         "matches": [
           {
-            "fixtureId": 555101,
-            "kickoff": "2026-11-29T00:00:00Z",
-            "competition": "BSA",
-            "venue": "home",
-            "opponent": "BAH",
-            "opponentName": "Bahia",
-            "opponentLogo": "https://crests.football-data.org/1777.png",
-            "goalsFor": 1,
-            "goalsAgainst": 2,
-            "halfFor": 0,
-            "halfAgainst": 1,
-            "firstGoal": "against",
-            "firstGoalMinute": null
-          },
-          {
             "fixtureId": 555080,
             "kickoff": "2026-11-19T00:30:00Z",
             "competition": "BSA",
@@ -1676,6 +1661,21 @@
             "halfFor": 1,
             "halfAgainst": 1,
             "firstGoal": null,
+            "firstGoalMinute": null
+          },
+          {
+            "fixtureId": 555002,
+            "kickoff": "2026-09-12T23:30:00Z",
+            "competition": "BSA",
+            "venue": "home",
+            "opponent": "RBB",
+            "opponentName": "Bragantino",
+            "opponentLogo": "https://crests.football-data.org/4286.png",
+            "goalsFor": 1,
+            "goalsAgainst": 1,
+            "halfFor": 0,
+            "halfAgainst": 1,
+            "firstGoal": "against",
             "firstGoalMinute": null
           }
         ]
@@ -30416,7 +30416,7 @@
       "leagueId": 88,
       "round": "Matchday 14",
       "kickoff": "2026-11-29T11:15:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "team": {
           "id": 680,
@@ -30738,7 +30738,16 @@
         ]
       },
       "h2h": [],
-      "result": null
+      "result": {
+        "goalsHome": 0,
+        "goalsAway": 0,
+        "halfHome": null,
+        "halfAway": null,
+        "firstGoal": null,
+        "firstGoalMinute": null,
+        "firstScorer": null,
+        "period": "LIVE"
+      }
     },
     {
       "id": 558517,
@@ -49316,21 +49325,6 @@
         },
         "matches": [
           {
-            "fixtureId": 555101,
-            "kickoff": "2026-11-29T00:00:00Z",
-            "competition": "BSA",
-            "venue": "away",
-            "opponent": "BOT",
-            "opponentName": "Botafogo",
-            "opponentLogo": "https://crests.football-data.org/1770.png",
-            "goalsFor": 2,
-            "goalsAgainst": 1,
-            "halfFor": 1,
-            "halfAgainst": 0,
-            "firstGoal": "for",
-            "firstGoalMinute": null
-          },
-          {
             "fixtureId": 555092,
             "kickoff": "2026-11-21T20:30:00Z",
             "competition": "BSA",
@@ -49448,6 +49442,21 @@
             "halfFor": 0,
             "halfAgainst": 1,
             "firstGoal": "against",
+            "firstGoalMinute": null
+          },
+          {
+            "fixtureId": 555010,
+            "kickoff": "2026-09-20T22:30:00Z",
+            "competition": "BSA",
+            "venue": "away",
+            "opponent": "CAP",
+            "opponentName": "Paranaense",
+            "opponentLogo": "https://crests.football-data.org/1768.png",
+            "goalsFor": 1,
+            "goalsAgainst": 2,
+            "halfFor": 1,
+            "halfAgainst": 1,
+            "firstGoal": null,
             "firstGoalMinute": null
           },
           {
@@ -52038,21 +52047,6 @@
         },
         "matches": [
           {
-            "fixtureId": 555101,
-            "kickoff": "2026-11-29T00:00:00Z",
-            "competition": "BSA",
-            "venue": "home",
-            "opponent": "BAH",
-            "opponentName": "Bahia",
-            "opponentLogo": "https://crests.football-data.org/1777.png",
-            "goalsFor": 1,
-            "goalsAgainst": 2,
-            "halfFor": 0,
-            "halfAgainst": 1,
-            "firstGoal": "against",
-            "firstGoalMinute": null
-          },
-          {
             "fixtureId": 555093,
             "kickoff": "2026-11-23T23:00:00Z",
             "competition": "BSA",
@@ -52185,6 +52179,21 @@
             "halfFor": 0,
             "halfAgainst": 2,
             "firstGoal": "against",
+            "firstGoalMinute": null
+          },
+          {
+            "fixtureId": 554941,
+            "kickoff": "2026-09-16T22:30:00Z",
+            "competition": "BSA",
+            "venue": "home",
+            "opponent": "FBP",
+            "opponentName": "Grêmio",
+            "opponentLogo": "https://crests.football-data.org/1767.png",
+            "goalsFor": 3,
+            "goalsAgainst": 2,
+            "halfFor": 1,
+            "halfAgainst": 1,
+            "firstGoal": null,
             "firstGoalMinute": null
           }
         ]
@@ -66580,21 +66589,6 @@
         },
         "matches": [
           {
-            "fixtureId": 567357,
-            "kickoff": "2026-11-28T15:30:00Z",
-            "competition": "PPL",
-            "venue": "away",
-            "opponent": "MOR",
-            "opponentName": "Moreirense",
-            "opponentLogo": "https://crests.football-data.org/583.png",
-            "goalsFor": 2,
-            "goalsAgainst": 0,
-            "halfFor": 1,
-            "halfAgainst": 0,
-            "firstGoal": "for",
-            "firstGoalMinute": null
-          },
-          {
             "fixtureId": 567351,
             "kickoff": "2026-11-08T15:30:00Z",
             "competition": "PPL",
@@ -66722,6 +66716,21 @@
             "opponent": "FAM",
             "opponentName": "Famalicão",
             "opponentLogo": "https://crests.football-data.org/5531.png",
+            "goalsFor": 1,
+            "goalsAgainst": 0,
+            "halfFor": 1,
+            "halfAgainst": 0,
+            "firstGoal": "for",
+            "firstGoalMinute": null
+          },
+          {
+            "fixtureId": 567273,
+            "kickoff": "2026-08-15T17:00:00Z",
+            "competition": "PPL",
+            "venue": "away",
+            "opponent": "ACV",
+            "opponentName": "Acad. Viseu",
+            "opponentLogo": "https://crests.football-data.org/5527.png",
             "goalsFor": 1,
             "goalsAgainst": 0,
             "halfFor": 1,
@@ -70447,21 +70456,6 @@
         },
         "matches": [
           {
-            "fixtureId": 567362,
-            "kickoff": "2026-11-28T15:30:00Z",
-            "competition": "PPL",
-            "venue": "home",
-            "opponent": "RIO",
-            "opponentName": "Rio Ave",
-            "opponentLogo": "https://crests.football-data.org/496.png",
-            "goalsFor": 0,
-            "goalsAgainst": 0,
-            "halfFor": 0,
-            "halfAgainst": 0,
-            "firstGoal": null,
-            "firstGoalMinute": null
-          },
-          {
             "fixtureId": 567353,
             "kickoff": "2026-11-06T20:45:00Z",
             "competition": "PPL",
@@ -70594,6 +70588,21 @@
             "halfFor": 0,
             "halfAgainst": 0,
             "firstGoal": "against",
+            "firstGoalMinute": null
+          },
+          {
+            "fixtureId": 567272,
+            "kickoff": "2026-08-16T17:00:00Z",
+            "competition": "PPL",
+            "venue": "home",
+            "opponent": "MOR",
+            "opponentName": "Moreirense",
+            "opponentLogo": "https://crests.football-data.org/583.png",
+            "goalsFor": 4,
+            "goalsAgainst": 0,
+            "halfFor": 3,
+            "halfAgainst": 0,
+            "firstGoal": "for",
             "firstGoalMinute": null
           }
         ]
@@ -74982,21 +74991,6 @@
         },
         "matches": [
           {
-            "fixtureId": 567356,
-            "kickoff": "2026-11-28T20:30:00Z",
-            "competition": "PPL",
-            "venue": "away",
-            "opponent": "GUI",
-            "opponentName": "Vitória SC",
-            "opponentLogo": "https://crests.football-data.org/5543.png",
-            "goalsFor": 1,
-            "goalsAgainst": 1,
-            "halfFor": 1,
-            "halfAgainst": 1,
-            "firstGoal": null,
-            "firstGoalMinute": null
-          },
-          {
             "fixtureId": 567355,
             "kickoff": "2026-11-08T20:30:00Z",
             "competition": "PPL",
@@ -75128,6 +75122,21 @@
             "goalsAgainst": 2,
             "halfFor": 1,
             "halfAgainst": 1,
+            "firstGoal": null,
+            "firstGoalMinute": null
+          },
+          {
+            "fixtureId": 567266,
+            "kickoff": "2026-08-15T14:30:00Z",
+            "competition": "PPL",
+            "venue": "away",
+            "opponent": "ALV",
+            "opponentName": "Alverca",
+            "opponentLogo": "https://crests.football-data.org/7822.png",
+            "goalsFor": 2,
+            "goalsAgainst": 2,
+            "halfFor": 0,
+            "halfAgainst": 0,
             "firstGoal": null,
             "firstGoalMinute": null
           }
@@ -75360,21 +75369,6 @@
         },
         "matches": [
           {
-            "fixtureId": 567362,
-            "kickoff": "2026-11-28T15:30:00Z",
-            "competition": "PPL",
-            "venue": "away",
-            "opponent": "FCA",
-            "opponentName": "Arouca",
-            "opponentLogo": "https://crests.football-data.org/712.png",
-            "goalsFor": 0,
-            "goalsAgainst": 0,
-            "halfFor": 0,
-            "halfAgainst": 0,
-            "firstGoal": null,
-            "firstGoalMinute": null
-          },
-          {
             "fixtureId": 567354,
             "kickoff": "2026-11-08T20:30:00Z",
             "competition": "PPL",
@@ -75507,6 +75501,21 @@
             "halfFor": 1,
             "halfAgainst": 0,
             "firstGoal": "for",
+            "firstGoalMinute": null
+          },
+          {
+            "fixtureId": 567261,
+            "kickoff": "2026-08-09T19:30:00Z",
+            "competition": "PPL",
+            "venue": "away",
+            "opponent": "GIL",
+            "opponentName": "Gil Vicente",
+            "opponentLogo": "https://crests.football-data.org/5533.png",
+            "goalsFor": 0,
+            "goalsAgainst": 1,
+            "halfFor": 0,
+            "halfAgainst": 0,
+            "firstGoal": "against",
             "firstGoalMinute": null
           }
         ]
@@ -78068,21 +78077,6 @@
         },
         "matches": [
           {
-            "fixtureId": 567356,
-            "kickoff": "2026-11-28T20:30:00Z",
-            "competition": "PPL",
-            "venue": "home",
-            "opponent": "AMA",
-            "opponentName": "Amadora",
-            "opponentLogo": "https://crests.football-data.org/9136.png",
-            "goalsFor": 1,
-            "goalsAgainst": 1,
-            "halfFor": 1,
-            "halfAgainst": 1,
-            "firstGoal": null,
-            "firstGoalMinute": null
-          },
-          {
             "fixtureId": 567349,
             "kickoff": "2026-11-08T18:00:00Z",
             "competition": "PPL",
@@ -78200,6 +78194,21 @@
             "halfFor": 0,
             "halfAgainst": 0,
             "firstGoal": "against",
+            "firstGoalMinute": null
+          },
+          {
+            "fixtureId": 567278,
+            "kickoff": "2026-08-23T14:30:00Z",
+            "competition": "PPL",
+            "venue": "home",
+            "opponent": "CDN",
+            "opponentName": "CD Nacional",
+            "opponentLogo": "https://crests.football-data.org/5529.png",
+            "goalsFor": 1,
+            "goalsAgainst": 0,
+            "halfFor": 1,
+            "halfAgainst": 0,
+            "firstGoal": "for",
             "firstGoalMinute": null
           },
           {
@@ -79580,21 +79589,6 @@
         },
         "matches": [
           {
-            "fixtureId": 567364,
-            "kickoff": "2026-11-28T18:00:00Z",
-            "competition": "PPL",
-            "venue": "home",
-            "opponent": "ALV",
-            "opponentName": "Alverca",
-            "opponentLogo": "https://crests.football-data.org/7822.png",
-            "goalsFor": 1,
-            "goalsAgainst": 2,
-            "halfFor": 0,
-            "halfAgainst": 1,
-            "firstGoal": "against",
-            "firstGoalMinute": null
-          },
-          {
             "fixtureId": 567352,
             "kickoff": "2026-11-08T15:30:00Z",
             "competition": "PPL",
@@ -79727,6 +79721,21 @@
             "halfFor": 2,
             "halfAgainst": 0,
             "firstGoal": "for",
+            "firstGoalMinute": null
+          },
+          {
+            "fixtureId": 567273,
+            "kickoff": "2026-08-15T17:00:00Z",
+            "competition": "PPL",
+            "venue": "home",
+            "opponent": "CD ",
+            "opponentName": "Santa Clara",
+            "opponentLogo": "https://crests.football-data.org/5530.png",
+            "goalsFor": 0,
+            "goalsAgainst": 1,
+            "halfFor": 0,
+            "halfAgainst": 1,
+            "firstGoal": "against",
             "firstGoalMinute": null
           }
         ]
@@ -80785,21 +80794,6 @@
         },
         "matches": [
           {
-            "fixtureId": 567364,
-            "kickoff": "2026-11-28T18:00:00Z",
-            "competition": "PPL",
-            "venue": "away",
-            "opponent": "ACV",
-            "opponentName": "Acad. Viseu",
-            "opponentLogo": "https://crests.football-data.org/5527.png",
-            "goalsFor": 2,
-            "goalsAgainst": 1,
-            "halfFor": 1,
-            "halfAgainst": 0,
-            "firstGoal": "for",
-            "firstGoalMinute": null
-          },
-          {
             "fixtureId": 567347,
             "kickoff": "2026-11-07T18:00:00Z",
             "competition": "PPL",
@@ -80933,6 +80927,21 @@
             "halfAgainst": 1,
             "firstGoal": "against",
             "firstGoalMinute": null
+          },
+          {
+            "fixtureId": 567265,
+            "kickoff": "2026-08-09T17:00:00Z",
+            "competition": "PPL",
+            "venue": "away",
+            "opponent": "FCP",
+            "opponentName": "Porto",
+            "opponentLogo": "https://crests.football-data.org/503.png",
+            "goalsFor": 0,
+            "goalsAgainst": 2,
+            "halfFor": 0,
+            "halfAgainst": 2,
+            "firstGoal": "against",
+            "firstGoalMinute": null
           }
         ]
       },
@@ -80944,21 +80953,6 @@
           "logo": "https://crests.football-data.org/583.png"
         },
         "matches": [
-          {
-            "fixtureId": 567357,
-            "kickoff": "2026-11-28T15:30:00Z",
-            "competition": "PPL",
-            "venue": "home",
-            "opponent": "CD ",
-            "opponentName": "Santa Clara",
-            "opponentLogo": "https://crests.football-data.org/5530.png",
-            "goalsFor": 0,
-            "goalsAgainst": 2,
-            "halfFor": 0,
-            "halfAgainst": 1,
-            "firstGoal": "against",
-            "firstGoalMinute": null
-          },
           {
             "fixtureId": 567350,
             "kickoff": "2026-11-07T20:30:00Z",
@@ -81092,6 +81086,21 @@
             "halfFor": 1,
             "halfAgainst": 0,
             "firstGoal": "for",
+            "firstGoalMinute": null
+          },
+          {
+            "fixtureId": 567259,
+            "kickoff": "2026-08-09T19:30:00Z",
+            "competition": "PPL",
+            "venue": "home",
+            "opponent": "SCB",
+            "opponentName": "Braga",
+            "opponentLogo": "https://crests.football-data.org/5613.png",
+            "goalsFor": 2,
+            "goalsAgainst": 2,
+            "halfFor": 1,
+            "halfAgainst": 1,
+            "firstGoal": null,
             "firstGoalMinute": null
           }
         ]
@@ -92943,21 +92952,6 @@
         },
         "matches": [
           {
-            "fixtureId": 567364,
-            "kickoff": "2026-11-28T18:00:00Z",
-            "competition": "PPL",
-            "venue": "home",
-            "opponent": "ALV",
-            "opponentName": "Alverca",
-            "opponentLogo": "https://crests.football-data.org/7822.png",
-            "goalsFor": 1,
-            "goalsAgainst": 2,
-            "halfFor": 0,
-            "halfAgainst": 1,
-            "firstGoal": "against",
-            "firstGoalMinute": null
-          },
-          {
             "fixtureId": 567352,
             "kickoff": "2026-11-08T15:30:00Z",
             "competition": "PPL",
@@ -93091,6 +93085,21 @@
             "halfAgainst": 0,
             "firstGoal": "for",
             "firstGoalMinute": null
+          },
+          {
+            "fixtureId": 567273,
+            "kickoff": "2026-08-15T17:00:00Z",
+            "competition": "PPL",
+            "venue": "home",
+            "opponent": "CD ",
+            "opponentName": "Santa Clara",
+            "opponentLogo": "https://crests.football-data.org/5530.png",
+            "goalsFor": 0,
+            "goalsAgainst": 1,
+            "halfFor": 0,
+            "halfAgainst": 1,
+            "firstGoal": "against",
+            "firstGoalMinute": null
           }
         ]
       },
@@ -93102,21 +93111,6 @@
           "logo": "https://crests.football-data.org/712.png"
         },
         "matches": [
-          {
-            "fixtureId": 567362,
-            "kickoff": "2026-11-28T15:30:00Z",
-            "competition": "PPL",
-            "venue": "home",
-            "opponent": "RIO",
-            "opponentName": "Rio Ave",
-            "opponentLogo": "https://crests.football-data.org/496.png",
-            "goalsFor": 0,
-            "goalsAgainst": 0,
-            "halfFor": 0,
-            "halfAgainst": 0,
-            "firstGoal": null,
-            "firstGoalMinute": null
-          },
           {
             "fixtureId": 567353,
             "kickoff": "2026-11-06T20:45:00Z",
@@ -93250,6 +93244,21 @@
             "halfFor": 0,
             "halfAgainst": 0,
             "firstGoal": "against",
+            "firstGoalMinute": null
+          },
+          {
+            "fixtureId": 567272,
+            "kickoff": "2026-08-16T17:00:00Z",
+            "competition": "PPL",
+            "venue": "home",
+            "opponent": "MOR",
+            "opponentName": "Moreirense",
+            "opponentLogo": "https://crests.football-data.org/583.png",
+            "goalsFor": 4,
+            "goalsAgainst": 0,
+            "halfFor": 3,
+            "halfAgainst": 0,
+            "firstGoal": "for",
             "firstGoalMinute": null
           }
         ]
@@ -100982,21 +100991,6 @@
         },
         "matches": [
           {
-            "fixtureId": 567357,
-            "kickoff": "2026-11-28T15:30:00Z",
-            "competition": "PPL",
-            "venue": "away",
-            "opponent": "MOR",
-            "opponentName": "Moreirense",
-            "opponentLogo": "https://crests.football-data.org/583.png",
-            "goalsFor": 2,
-            "goalsAgainst": 0,
-            "halfFor": 1,
-            "halfAgainst": 0,
-            "firstGoal": "for",
-            "firstGoalMinute": null
-          },
-          {
             "fixtureId": 567351,
             "kickoff": "2026-11-08T15:30:00Z",
             "competition": "PPL",
@@ -101124,6 +101118,21 @@
             "opponent": "FAM",
             "opponentName": "Famalicão",
             "opponentLogo": "https://crests.football-data.org/5531.png",
+            "goalsFor": 1,
+            "goalsAgainst": 0,
+            "halfFor": 1,
+            "halfAgainst": 0,
+            "firstGoal": "for",
+            "firstGoalMinute": null
+          },
+          {
+            "fixtureId": 567273,
+            "kickoff": "2026-08-15T17:00:00Z",
+            "competition": "PPL",
+            "venue": "away",
+            "opponent": "ACV",
+            "opponentName": "Acad. Viseu",
+            "opponentLogo": "https://crests.football-data.org/5527.png",
             "goalsFor": 1,
             "goalsAgainst": 0,
             "halfFor": 1,
@@ -103531,21 +103540,6 @@
         },
         "matches": [
           {
-            "fixtureId": 567362,
-            "kickoff": "2026-11-28T15:30:00Z",
-            "competition": "PPL",
-            "venue": "away",
-            "opponent": "FCA",
-            "opponentName": "Arouca",
-            "opponentLogo": "https://crests.football-data.org/712.png",
-            "goalsFor": 0,
-            "goalsAgainst": 0,
-            "halfFor": 0,
-            "halfAgainst": 0,
-            "firstGoal": null,
-            "firstGoalMinute": null
-          },
-          {
             "fixtureId": 567354,
             "kickoff": "2026-11-08T20:30:00Z",
             "competition": "PPL",
@@ -103678,6 +103672,21 @@
             "halfFor": 1,
             "halfAgainst": 0,
             "firstGoal": "for",
+            "firstGoalMinute": null
+          },
+          {
+            "fixtureId": 567261,
+            "kickoff": "2026-08-09T19:30:00Z",
+            "competition": "PPL",
+            "venue": "away",
+            "opponent": "GIL",
+            "opponentName": "Gil Vicente",
+            "opponentLogo": "https://crests.football-data.org/5533.png",
+            "goalsFor": 0,
+            "goalsAgainst": 1,
+            "halfFor": 0,
+            "halfAgainst": 0,
+            "firstGoal": "against",
             "firstGoalMinute": null
           }
         ]
@@ -111581,21 +111590,6 @@
         },
         "matches": [
           {
-            "fixtureId": 567357,
-            "kickoff": "2026-11-28T15:30:00Z",
-            "competition": "PPL",
-            "venue": "home",
-            "opponent": "CD ",
-            "opponentName": "Santa Clara",
-            "opponentLogo": "https://crests.football-data.org/5530.png",
-            "goalsFor": 0,
-            "goalsAgainst": 2,
-            "halfFor": 0,
-            "halfAgainst": 1,
-            "firstGoal": "against",
-            "firstGoalMinute": null
-          },
-          {
             "fixtureId": 567350,
             "kickoff": "2026-11-07T20:30:00Z",
             "competition": "PPL",
@@ -111728,6 +111722,21 @@
             "halfFor": 1,
             "halfAgainst": 0,
             "firstGoal": "for",
+            "firstGoalMinute": null
+          },
+          {
+            "fixtureId": 567259,
+            "kickoff": "2026-08-09T19:30:00Z",
+            "competition": "PPL",
+            "venue": "home",
+            "opponent": "SCB",
+            "opponentName": "Braga",
+            "opponentLogo": "https://crests.football-data.org/5613.png",
+            "goalsFor": 2,
+            "goalsAgainst": 2,
+            "halfFor": 1,
+            "halfAgainst": 1,
+            "firstGoal": null,
             "firstGoalMinute": null
           }
         ]
@@ -114178,21 +114187,6 @@
         },
         "matches": [
           {
-            "fixtureId": 567356,
-            "kickoff": "2026-11-28T20:30:00Z",
-            "competition": "PPL",
-            "venue": "home",
-            "opponent": "AMA",
-            "opponentName": "Amadora",
-            "opponentLogo": "https://crests.football-data.org/9136.png",
-            "goalsFor": 1,
-            "goalsAgainst": 1,
-            "halfFor": 1,
-            "halfAgainst": 1,
-            "firstGoal": null,
-            "firstGoalMinute": null
-          },
-          {
             "fixtureId": 567349,
             "kickoff": "2026-11-08T18:00:00Z",
             "competition": "PPL",
@@ -114313,6 +114307,21 @@
             "firstGoalMinute": null
           },
           {
+            "fixtureId": 567278,
+            "kickoff": "2026-08-23T14:30:00Z",
+            "competition": "PPL",
+            "venue": "home",
+            "opponent": "CDN",
+            "opponentName": "CD Nacional",
+            "opponentLogo": "https://crests.football-data.org/5529.png",
+            "goalsFor": 1,
+            "goalsAgainst": 0,
+            "halfFor": 1,
+            "halfAgainst": 0,
+            "firstGoal": "for",
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 567268,
             "kickoff": "2026-08-14T19:15:00Z",
             "competition": "PPL",
@@ -114337,21 +114346,6 @@
           "logo": "https://crests.football-data.org/7822.png"
         },
         "matches": [
-          {
-            "fixtureId": 567364,
-            "kickoff": "2026-11-28T18:00:00Z",
-            "competition": "PPL",
-            "venue": "away",
-            "opponent": "ACV",
-            "opponentName": "Acad. Viseu",
-            "opponentLogo": "https://crests.football-data.org/5527.png",
-            "goalsFor": 2,
-            "goalsAgainst": 1,
-            "halfFor": 1,
-            "halfAgainst": 0,
-            "firstGoal": "for",
-            "firstGoalMinute": null
-          },
           {
             "fixtureId": 567347,
             "kickoff": "2026-11-07T18:00:00Z",
@@ -114484,6 +114478,21 @@
             "goalsAgainst": 3,
             "halfFor": 0,
             "halfAgainst": 1,
+            "firstGoal": "against",
+            "firstGoalMinute": null
+          },
+          {
+            "fixtureId": 567265,
+            "kickoff": "2026-08-09T17:00:00Z",
+            "competition": "PPL",
+            "venue": "away",
+            "opponent": "FCP",
+            "opponentName": "Porto",
+            "opponentLogo": "https://crests.football-data.org/503.png",
+            "goalsFor": 0,
+            "goalsAgainst": 2,
+            "halfFor": 0,
+            "halfAgainst": 2,
             "firstGoal": "against",
             "firstGoalMinute": null
           }
@@ -116911,21 +116920,6 @@
         },
         "matches": [
           {
-            "fixtureId": 567356,
-            "kickoff": "2026-11-28T20:30:00Z",
-            "competition": "PPL",
-            "venue": "away",
-            "opponent": "GUI",
-            "opponentName": "Vitória SC",
-            "opponentLogo": "https://crests.football-data.org/5543.png",
-            "goalsFor": 1,
-            "goalsAgainst": 1,
-            "halfFor": 1,
-            "halfAgainst": 1,
-            "firstGoal": null,
-            "firstGoalMinute": null
-          },
-          {
             "fixtureId": 567355,
             "kickoff": "2026-11-08T20:30:00Z",
             "competition": "PPL",
@@ -117057,6 +117051,21 @@
             "goalsAgainst": 2,
             "halfFor": 1,
             "halfAgainst": 1,
+            "firstGoal": null,
+            "firstGoalMinute": null
+          },
+          {
+            "fixtureId": 567266,
+            "kickoff": "2026-08-15T14:30:00Z",
+            "competition": "PPL",
+            "venue": "away",
+            "opponent": "ALV",
+            "opponentName": "Alverca",
+            "opponentLogo": "https://crests.football-data.org/7822.png",
+            "goalsFor": 2,
+            "goalsAgainst": 2,
+            "halfFor": 0,
+            "halfAgainst": 0,
             "firstGoal": null,
             "firstGoalMinute": null
           }
@@ -129490,21 +129499,6 @@
         },
         "matches": [
           {
-            "fixtureId": 567364,
-            "kickoff": "2026-11-28T18:00:00Z",
-            "competition": "PPL",
-            "venue": "away",
-            "opponent": "ACV",
-            "opponentName": "Acad. Viseu",
-            "opponentLogo": "https://crests.football-data.org/5527.png",
-            "goalsFor": 2,
-            "goalsAgainst": 1,
-            "halfFor": 1,
-            "halfAgainst": 0,
-            "firstGoal": "for",
-            "firstGoalMinute": null
-          },
-          {
             "fixtureId": 567347,
             "kickoff": "2026-11-07T18:00:00Z",
             "competition": "PPL",
@@ -129636,6 +129630,21 @@
             "goalsAgainst": 3,
             "halfFor": 0,
             "halfAgainst": 1,
+            "firstGoal": "against",
+            "firstGoalMinute": null
+          },
+          {
+            "fixtureId": 567265,
+            "kickoff": "2026-08-09T17:00:00Z",
+            "competition": "PPL",
+            "venue": "away",
+            "opponent": "FCP",
+            "opponentName": "Porto",
+            "opponentLogo": "https://crests.football-data.org/503.png",
+            "goalsFor": 0,
+            "goalsAgainst": 2,
+            "halfFor": 0,
+            "halfAgainst": 2,
             "firstGoal": "against",
             "firstGoalMinute": null
           }
@@ -130600,21 +130609,6 @@
         },
         "matches": [
           {
-            "fixtureId": 567362,
-            "kickoff": "2026-11-28T15:30:00Z",
-            "competition": "PPL",
-            "venue": "home",
-            "opponent": "RIO",
-            "opponentName": "Rio Ave",
-            "opponentLogo": "https://crests.football-data.org/496.png",
-            "goalsFor": 0,
-            "goalsAgainst": 0,
-            "halfFor": 0,
-            "halfAgainst": 0,
-            "firstGoal": null,
-            "firstGoalMinute": null
-          },
-          {
             "fixtureId": 567353,
             "kickoff": "2026-11-06T20:45:00Z",
             "competition": "PPL",
@@ -130747,6 +130741,21 @@
             "halfFor": 0,
             "halfAgainst": 0,
             "firstGoal": "against",
+            "firstGoalMinute": null
+          },
+          {
+            "fixtureId": 567272,
+            "kickoff": "2026-08-16T17:00:00Z",
+            "competition": "PPL",
+            "venue": "home",
+            "opponent": "MOR",
+            "opponentName": "Moreirense",
+            "opponentLogo": "https://crests.football-data.org/583.png",
+            "goalsFor": 4,
+            "goalsAgainst": 0,
+            "halfFor": 3,
+            "halfAgainst": 0,
+            "firstGoal": "for",
             "firstGoalMinute": null
           }
         ]
@@ -138333,21 +138342,6 @@
         },
         "matches": [
           {
-            "fixtureId": 567357,
-            "kickoff": "2026-11-28T15:30:00Z",
-            "competition": "PPL",
-            "venue": "home",
-            "opponent": "CD ",
-            "opponentName": "Santa Clara",
-            "opponentLogo": "https://crests.football-data.org/5530.png",
-            "goalsFor": 0,
-            "goalsAgainst": 2,
-            "halfFor": 0,
-            "halfAgainst": 1,
-            "firstGoal": "against",
-            "firstGoalMinute": null
-          },
-          {
             "fixtureId": 567350,
             "kickoff": "2026-11-07T20:30:00Z",
             "competition": "PPL",
@@ -138480,6 +138474,21 @@
             "halfFor": 1,
             "halfAgainst": 0,
             "firstGoal": "for",
+            "firstGoalMinute": null
+          },
+          {
+            "fixtureId": 567259,
+            "kickoff": "2026-08-09T19:30:00Z",
+            "competition": "PPL",
+            "venue": "home",
+            "opponent": "SCB",
+            "opponentName": "Braga",
+            "opponentLogo": "https://crests.football-data.org/5613.png",
+            "goalsFor": 2,
+            "goalsAgainst": 2,
+            "halfFor": 1,
+            "halfAgainst": 1,
+            "firstGoal": null,
             "firstGoalMinute": null
           }
         ]
@@ -140063,21 +140072,6 @@
         },
         "matches": [
           {
-            "fixtureId": 567356,
-            "kickoff": "2026-11-28T20:30:00Z",
-            "competition": "PPL",
-            "venue": "away",
-            "opponent": "GUI",
-            "opponentName": "Vitória SC",
-            "opponentLogo": "https://crests.football-data.org/5543.png",
-            "goalsFor": 1,
-            "goalsAgainst": 1,
-            "halfFor": 1,
-            "halfAgainst": 1,
-            "firstGoal": null,
-            "firstGoalMinute": null
-          },
-          {
             "fixtureId": 567355,
             "kickoff": "2026-11-08T20:30:00Z",
             "competition": "PPL",
@@ -140209,6 +140203,21 @@
             "goalsAgainst": 2,
             "halfFor": 1,
             "halfAgainst": 1,
+            "firstGoal": null,
+            "firstGoalMinute": null
+          },
+          {
+            "fixtureId": 567266,
+            "kickoff": "2026-08-15T14:30:00Z",
+            "competition": "PPL",
+            "venue": "away",
+            "opponent": "ALV",
+            "opponentName": "Alverca",
+            "opponentLogo": "https://crests.football-data.org/7822.png",
+            "goalsFor": 2,
+            "goalsAgainst": 2,
+            "halfFor": 0,
+            "halfAgainst": 0,
             "firstGoal": null,
             "firstGoalMinute": null
           }
@@ -141477,21 +141486,6 @@
         },
         "matches": [
           {
-            "fixtureId": 567357,
-            "kickoff": "2026-11-28T15:30:00Z",
-            "competition": "PPL",
-            "venue": "away",
-            "opponent": "MOR",
-            "opponentName": "Moreirense",
-            "opponentLogo": "https://crests.football-data.org/583.png",
-            "goalsFor": 2,
-            "goalsAgainst": 0,
-            "halfFor": 1,
-            "halfAgainst": 0,
-            "firstGoal": "for",
-            "firstGoalMinute": null
-          },
-          {
             "fixtureId": 567351,
             "kickoff": "2026-11-08T15:30:00Z",
             "competition": "PPL",
@@ -141625,6 +141619,21 @@
             "halfAgainst": 0,
             "firstGoal": "for",
             "firstGoalMinute": null
+          },
+          {
+            "fixtureId": 567273,
+            "kickoff": "2026-08-15T17:00:00Z",
+            "competition": "PPL",
+            "venue": "away",
+            "opponent": "ACV",
+            "opponentName": "Acad. Viseu",
+            "opponentLogo": "https://crests.football-data.org/5527.png",
+            "goalsFor": 1,
+            "goalsAgainst": 0,
+            "halfFor": 1,
+            "halfAgainst": 0,
+            "firstGoal": "for",
+            "firstGoalMinute": null
           }
         ]
       },
@@ -141636,21 +141645,6 @@
           "logo": "https://crests.football-data.org/5543.png"
         },
         "matches": [
-          {
-            "fixtureId": 567356,
-            "kickoff": "2026-11-28T20:30:00Z",
-            "competition": "PPL",
-            "venue": "home",
-            "opponent": "AMA",
-            "opponentName": "Amadora",
-            "opponentLogo": "https://crests.football-data.org/9136.png",
-            "goalsFor": 1,
-            "goalsAgainst": 1,
-            "halfFor": 1,
-            "halfAgainst": 1,
-            "firstGoal": null,
-            "firstGoalMinute": null
-          },
           {
             "fixtureId": 567349,
             "kickoff": "2026-11-08T18:00:00Z",
@@ -141772,6 +141766,21 @@
             "firstGoalMinute": null
           },
           {
+            "fixtureId": 567278,
+            "kickoff": "2026-08-23T14:30:00Z",
+            "competition": "PPL",
+            "venue": "home",
+            "opponent": "CDN",
+            "opponentName": "CD Nacional",
+            "opponentLogo": "https://crests.football-data.org/5529.png",
+            "goalsFor": 1,
+            "goalsAgainst": 0,
+            "halfFor": 1,
+            "halfAgainst": 0,
+            "firstGoal": "for",
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 567268,
             "kickoff": "2026-08-14T19:15:00Z",
             "competition": "PPL",
@@ -141854,21 +141863,6 @@
           "logo": "https://crests.football-data.org/496.png"
         },
         "matches": [
-          {
-            "fixtureId": 567362,
-            "kickoff": "2026-11-28T15:30:00Z",
-            "competition": "PPL",
-            "venue": "away",
-            "opponent": "FCA",
-            "opponentName": "Arouca",
-            "opponentLogo": "https://crests.football-data.org/712.png",
-            "goalsFor": 0,
-            "goalsAgainst": 0,
-            "halfFor": 0,
-            "halfAgainst": 0,
-            "firstGoal": null,
-            "firstGoalMinute": null
-          },
           {
             "fixtureId": 567354,
             "kickoff": "2026-11-08T20:30:00Z",
@@ -142002,6 +141996,21 @@
             "halfFor": 1,
             "halfAgainst": 0,
             "firstGoal": "for",
+            "firstGoalMinute": null
+          },
+          {
+            "fixtureId": 567261,
+            "kickoff": "2026-08-09T19:30:00Z",
+            "competition": "PPL",
+            "venue": "away",
+            "opponent": "GIL",
+            "opponentName": "Gil Vicente",
+            "opponentLogo": "https://crests.football-data.org/5533.png",
+            "goalsFor": 0,
+            "goalsAgainst": 1,
+            "halfFor": 0,
+            "halfAgainst": 0,
+            "firstGoal": "against",
             "firstGoalMinute": null
           }
         ]
@@ -143149,21 +143158,6 @@
         },
         "matches": [
           {
-            "fixtureId": 567364,
-            "kickoff": "2026-11-28T18:00:00Z",
-            "competition": "PPL",
-            "venue": "home",
-            "opponent": "ALV",
-            "opponentName": "Alverca",
-            "opponentLogo": "https://crests.football-data.org/7822.png",
-            "goalsFor": 1,
-            "goalsAgainst": 2,
-            "halfFor": 0,
-            "halfAgainst": 1,
-            "firstGoal": "against",
-            "firstGoalMinute": null
-          },
-          {
             "fixtureId": 567352,
             "kickoff": "2026-11-08T15:30:00Z",
             "competition": "PPL",
@@ -143296,6 +143290,21 @@
             "halfFor": 2,
             "halfAgainst": 0,
             "firstGoal": "for",
+            "firstGoalMinute": null
+          },
+          {
+            "fixtureId": 567273,
+            "kickoff": "2026-08-15T17:00:00Z",
+            "competition": "PPL",
+            "venue": "home",
+            "opponent": "CD ",
+            "opponentName": "Santa Clara",
+            "opponentLogo": "https://crests.football-data.org/5530.png",
+            "goalsFor": 0,
+            "goalsAgainst": 1,
+            "halfFor": 0,
+            "halfAgainst": 1,
+            "firstGoal": "against",
             "firstGoalMinute": null
           }
         ]
@@ -150704,21 +150713,6 @@
         },
         "matches": [
           {
-            "fixtureId": 567357,
-            "kickoff": "2026-11-28T15:30:00Z",
-            "competition": "PPL",
-            "venue": "away",
-            "opponent": "MOR",
-            "opponentName": "Moreirense",
-            "opponentLogo": "https://crests.football-data.org/583.png",
-            "goalsFor": 2,
-            "goalsAgainst": 0,
-            "halfFor": 1,
-            "halfAgainst": 0,
-            "firstGoal": "for",
-            "firstGoalMinute": null
-          },
-          {
             "fixtureId": 567351,
             "kickoff": "2026-11-08T15:30:00Z",
             "competition": "PPL",
@@ -150852,6 +150846,21 @@
             "halfAgainst": 0,
             "firstGoal": "for",
             "firstGoalMinute": null
+          },
+          {
+            "fixtureId": 567273,
+            "kickoff": "2026-08-15T17:00:00Z",
+            "competition": "PPL",
+            "venue": "away",
+            "opponent": "ACV",
+            "opponentName": "Acad. Viseu",
+            "opponentLogo": "https://crests.football-data.org/5527.png",
+            "goalsFor": 1,
+            "goalsAgainst": 0,
+            "halfFor": 1,
+            "halfAgainst": 0,
+            "firstGoal": "for",
+            "firstGoalMinute": null
           }
         ]
       },
@@ -150863,21 +150872,6 @@
           "logo": "https://crests.football-data.org/9136.png"
         },
         "matches": [
-          {
-            "fixtureId": 567356,
-            "kickoff": "2026-11-28T20:30:00Z",
-            "competition": "PPL",
-            "venue": "away",
-            "opponent": "GUI",
-            "opponentName": "Vitória SC",
-            "opponentLogo": "https://crests.football-data.org/5543.png",
-            "goalsFor": 1,
-            "goalsAgainst": 1,
-            "halfFor": 1,
-            "halfAgainst": 1,
-            "firstGoal": null,
-            "firstGoalMinute": null
-          },
           {
             "fixtureId": 567355,
             "kickoff": "2026-11-08T20:30:00Z",
@@ -151010,6 +151004,21 @@
             "goalsAgainst": 2,
             "halfFor": 1,
             "halfAgainst": 1,
+            "firstGoal": null,
+            "firstGoalMinute": null
+          },
+          {
+            "fixtureId": 567266,
+            "kickoff": "2026-08-15T14:30:00Z",
+            "competition": "PPL",
+            "venue": "away",
+            "opponent": "ALV",
+            "opponentName": "Alverca",
+            "opponentLogo": "https://crests.football-data.org/7822.png",
+            "goalsFor": 2,
+            "goalsAgainst": 2,
+            "halfFor": 0,
+            "halfAgainst": 0,
             "firstGoal": null,
             "firstGoalMinute": null
           }
@@ -152327,21 +152336,6 @@
         },
         "matches": [
           {
-            "fixtureId": 567362,
-            "kickoff": "2026-11-28T15:30:00Z",
-            "competition": "PPL",
-            "venue": "home",
-            "opponent": "RIO",
-            "opponentName": "Rio Ave",
-            "opponentLogo": "https://crests.football-data.org/496.png",
-            "goalsFor": 0,
-            "goalsAgainst": 0,
-            "halfFor": 0,
-            "halfAgainst": 0,
-            "firstGoal": null,
-            "firstGoalMinute": null
-          },
-          {
             "fixtureId": 567353,
             "kickoff": "2026-11-06T20:45:00Z",
             "competition": "PPL",
@@ -152474,6 +152468,21 @@
             "halfFor": 0,
             "halfAgainst": 0,
             "firstGoal": "against",
+            "firstGoalMinute": null
+          },
+          {
+            "fixtureId": 567272,
+            "kickoff": "2026-08-16T17:00:00Z",
+            "competition": "PPL",
+            "venue": "home",
+            "opponent": "MOR",
+            "opponentName": "Moreirense",
+            "opponentLogo": "https://crests.football-data.org/583.png",
+            "goalsFor": 4,
+            "goalsAgainst": 0,
+            "halfFor": 3,
+            "halfAgainst": 0,
+            "firstGoal": "for",
             "firstGoalMinute": null
           }
         ]
