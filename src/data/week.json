@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T00:40:08.679Z",
+  "generatedAt": "2026-12-05T05:33:05.488Z",
   "weekStart": "2026-11-30",
   "fixtures": [
     {
@@ -10976,7 +10976,7 @@
       "leagueId": 135,
       "round": "Matchday 14",
       "kickoff": "2026-12-04T19:45:00Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "team": {
           "id": 103,
@@ -11347,7 +11347,16 @@
           "halfAway": 1
         }
       ],
-      "result": null
+      "result": {
+        "goalsHome": 1,
+        "goalsAway": 0,
+        "halfHome": 1,
+        "halfAway": 0,
+        "firstGoal": "home",
+        "firstGoalMinute": null,
+        "firstScorer": null,
+        "period": null
+      }
     },
     {
       "id": 559609,
@@ -42392,6 +42401,21 @@
         },
         "matches": [
           {
+            "fixtureId": 558502,
+            "kickoff": "2026-12-04T19:45:00Z",
+            "competition": "SA",
+            "venue": "away",
+            "opponent": "BOL",
+            "opponentName": "Bologna",
+            "opponentLogo": "https://crests.football-data.org/103.png",
+            "goalsFor": 0,
+            "goalsAgainst": 1,
+            "halfFor": 0,
+            "halfAgainst": 1,
+            "firstGoal": "against",
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 558512,
             "kickoff": "2026-11-29T17:00:00Z",
             "competition": "SA",
@@ -42494,21 +42518,6 @@
             "halfFor": 2,
             "halfAgainst": 1,
             "firstGoal": "for",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 558564,
-            "kickoff": "2026-10-24T16:00:00Z",
-            "competition": "SA",
-            "venue": "away",
-            "opponent": "NAP",
-            "opponentName": "Napoli",
-            "opponentLogo": "https://crests.football-data.org/113.png",
-            "goalsFor": 3,
-            "goalsAgainst": 3,
-            "halfFor": 0,
-            "halfAgainst": 1,
-            "firstGoal": "against",
             "firstGoalMinute": null
           },
           {
@@ -61187,6 +61196,21 @@
         },
         "matches": [
           {
+            "fixtureId": 558502,
+            "kickoff": "2026-12-04T19:45:00Z",
+            "competition": "SA",
+            "venue": "home",
+            "opponent": "ROM",
+            "opponentName": "Roma",
+            "opponentLogo": "https://crests.football-data.org/100.png",
+            "goalsFor": 1,
+            "goalsAgainst": 0,
+            "halfFor": 1,
+            "halfAgainst": 0,
+            "firstGoal": "for",
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 558515,
             "kickoff": "2026-11-27T19:45:00Z",
             "competition": "SA",
@@ -61319,21 +61343,6 @@
             "halfFor": 1,
             "halfAgainst": 0,
             "firstGoal": "for",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 558613,
-            "kickoff": "2026-09-06T16:00:00Z",
-            "competition": "SA",
-            "venue": "home",
-            "opponent": "SAS",
-            "opponentName": "Sassuolo",
-            "opponentLogo": "https://crests.football-data.org/471.png",
-            "goalsFor": 2,
-            "goalsAgainst": 2,
-            "halfFor": 0,
-            "halfAgainst": 1,
-            "firstGoal": "against",
             "firstGoalMinute": null
           }
         ]
@@ -64394,6 +64403,21 @@
         },
         "matches": [
           {
+            "fixtureId": 558502,
+            "kickoff": "2026-12-04T19:45:00Z",
+            "competition": "SA",
+            "venue": "away",
+            "opponent": "BOL",
+            "opponentName": "Bologna",
+            "opponentLogo": "https://crests.football-data.org/103.png",
+            "goalsFor": 0,
+            "goalsAgainst": 1,
+            "halfFor": 0,
+            "halfAgainst": 1,
+            "firstGoal": "against",
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 558512,
             "kickoff": "2026-11-29T17:00:00Z",
             "competition": "SA",
@@ -64496,21 +64520,6 @@
             "halfFor": 2,
             "halfAgainst": 1,
             "firstGoal": "for",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 558564,
-            "kickoff": "2026-10-24T16:00:00Z",
-            "competition": "SA",
-            "venue": "away",
-            "opponent": "NAP",
-            "opponentName": "Napoli",
-            "opponentLogo": "https://crests.football-data.org/113.png",
-            "goalsFor": 3,
-            "goalsAgainst": 3,
-            "halfFor": 0,
-            "halfAgainst": 1,
-            "firstGoal": "against",
             "firstGoalMinute": null
           },
           {
@@ -88256,6 +88265,21 @@
         },
         "matches": [
           {
+            "fixtureId": 558502,
+            "kickoff": "2026-12-04T19:45:00Z",
+            "competition": "SA",
+            "venue": "away",
+            "opponent": "BOL",
+            "opponentName": "Bologna",
+            "opponentLogo": "https://crests.football-data.org/103.png",
+            "goalsFor": 0,
+            "goalsAgainst": 1,
+            "halfFor": 0,
+            "halfAgainst": 1,
+            "firstGoal": "against",
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 558512,
             "kickoff": "2026-11-29T17:00:00Z",
             "competition": "SA",
@@ -88358,21 +88382,6 @@
             "halfFor": 2,
             "halfAgainst": 1,
             "firstGoal": "for",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 558564,
-            "kickoff": "2026-10-24T16:00:00Z",
-            "competition": "SA",
-            "venue": "away",
-            "opponent": "NAP",
-            "opponentName": "Napoli",
-            "opponentLogo": "https://crests.football-data.org/113.png",
-            "goalsFor": 3,
-            "goalsAgainst": 3,
-            "halfFor": 0,
-            "halfAgainst": 1,
-            "firstGoal": "against",
             "firstGoalMinute": null
           },
           {
@@ -90257,6 +90266,21 @@
         },
         "matches": [
           {
+            "fixtureId": 558502,
+            "kickoff": "2026-12-04T19:45:00Z",
+            "competition": "SA",
+            "venue": "home",
+            "opponent": "ROM",
+            "opponentName": "Roma",
+            "opponentLogo": "https://crests.football-data.org/100.png",
+            "goalsFor": 1,
+            "goalsAgainst": 0,
+            "halfFor": 1,
+            "halfAgainst": 0,
+            "firstGoal": "for",
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 558515,
             "kickoff": "2026-11-27T19:45:00Z",
             "competition": "SA",
@@ -90389,21 +90413,6 @@
             "halfFor": 1,
             "halfAgainst": 0,
             "firstGoal": "for",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 558613,
-            "kickoff": "2026-09-06T16:00:00Z",
-            "competition": "SA",
-            "venue": "home",
-            "opponent": "SAS",
-            "opponentName": "Sassuolo",
-            "opponentLogo": "https://crests.football-data.org/471.png",
-            "goalsFor": 2,
-            "goalsAgainst": 2,
-            "halfFor": 0,
-            "halfAgainst": 1,
-            "firstGoal": "against",
             "firstGoalMinute": null
           }
         ]
@@ -127487,6 +127496,21 @@
         },
         "matches": [
           {
+            "fixtureId": 558502,
+            "kickoff": "2026-12-04T19:45:00Z",
+            "competition": "SA",
+            "venue": "away",
+            "opponent": "BOL",
+            "opponentName": "Bologna",
+            "opponentLogo": "https://crests.football-data.org/103.png",
+            "goalsFor": 0,
+            "goalsAgainst": 1,
+            "halfFor": 0,
+            "halfAgainst": 1,
+            "firstGoal": "against",
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 558512,
             "kickoff": "2026-11-29T17:00:00Z",
             "competition": "SA",
@@ -127589,21 +127613,6 @@
             "halfFor": 2,
             "halfAgainst": 1,
             "firstGoal": "for",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 558564,
-            "kickoff": "2026-10-24T16:00:00Z",
-            "competition": "SA",
-            "venue": "away",
-            "opponent": "NAP",
-            "opponentName": "Napoli",
-            "opponentLogo": "https://crests.football-data.org/113.png",
-            "goalsFor": 3,
-            "goalsAgainst": 3,
-            "halfFor": 0,
-            "halfAgainst": 1,
-            "firstGoal": "against",
             "firstGoalMinute": null
           },
           {
@@ -137608,6 +137617,21 @@
         },
         "matches": [
           {
+            "fixtureId": 558502,
+            "kickoff": "2026-12-04T19:45:00Z",
+            "competition": "SA",
+            "venue": "home",
+            "opponent": "ROM",
+            "opponentName": "Roma",
+            "opponentLogo": "https://crests.football-data.org/100.png",
+            "goalsFor": 1,
+            "goalsAgainst": 0,
+            "halfFor": 1,
+            "halfAgainst": 0,
+            "firstGoal": "for",
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 558515,
             "kickoff": "2026-11-27T19:45:00Z",
             "competition": "SA",
@@ -137740,21 +137764,6 @@
             "halfFor": 1,
             "halfAgainst": 0,
             "firstGoal": "for",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 558613,
-            "kickoff": "2026-09-06T16:00:00Z",
-            "competition": "SA",
-            "venue": "home",
-            "opponent": "SAS",
-            "opponentName": "Sassuolo",
-            "opponentLogo": "https://crests.football-data.org/471.png",
-            "goalsFor": 2,
-            "goalsAgainst": 2,
-            "halfFor": 0,
-            "halfAgainst": 1,
-            "firstGoal": "against",
             "firstGoalMinute": null
           }
         ]
