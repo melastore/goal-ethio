@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T05:56:05.762Z",
+  "generatedAt": "2026-12-07T18:19:59.488Z",
   "weekStart": "2026-12-07",
   "fixtures": [
     {
@@ -7,7 +7,7 @@
       "leagueId": 135,
       "round": "Matchday 14",
       "kickoff": "2026-12-07T17:30:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "team": {
           "id": 454,
@@ -329,7 +329,16 @@
         ]
       },
       "h2h": [],
-      "result": null
+      "result": {
+        "goalsHome": 0,
+        "goalsAway": 1,
+        "halfHome": null,
+        "halfAway": null,
+        "firstGoal": "away",
+        "firstGoalMinute": null,
+        "firstScorer": null,
+        "period": "LIVE"
+      }
     },
     {
       "id": 558503,
