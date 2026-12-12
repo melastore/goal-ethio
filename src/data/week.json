@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T09:12:25.747Z",
+  "generatedAt": "2026-12-12T13:14:23.512Z",
   "weekStart": "2026-12-07",
   "fixtures": [
     {
@@ -13271,7 +13271,7 @@
       "leagueId": 40,
       "round": "Matchday 21",
       "kickoff": "2026-12-11T20:00:00Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "team": {
           "id": 60,
@@ -13578,7 +13578,16 @@
         ]
       },
       "h2h": [],
-      "result": null
+      "result": {
+        "goalsHome": 1,
+        "goalsAway": 0,
+        "halfHome": 1,
+        "halfAway": 0,
+        "firstGoal": "home",
+        "firstGoalMinute": null,
+        "firstScorer": null,
+        "period": null
+      }
     },
     {
       "id": 567375,
@@ -15048,7 +15057,7 @@
       "leagueId": 140,
       "round": "Matchday 16",
       "kickoff": "2026-12-12T13:00:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "team": {
           "id": 88,
@@ -15395,7 +15404,16 @@
           "halfAway": 0
         }
       ],
-      "result": null
+      "result": {
+        "goalsHome": 0,
+        "goalsAway": 0,
+        "halfHome": null,
+        "halfAway": null,
+        "firstGoal": null,
+        "firstGoalMinute": null,
+        "firstScorer": null,
+        "period": "LIVE"
+      }
     },
     {
       "id": 558494,
@@ -39628,21 +39646,6 @@
         },
         "matches": [
           {
-            "fixtureId": 558491,
-            "kickoff": "2026-12-11T19:45:00Z",
-            "competition": "SA",
-            "venue": "away",
-            "opponent": "UDI",
-            "opponentName": "Udinese",
-            "opponentLogo": "https://crests.football-data.org/115.png",
-            "goalsFor": 3,
-            "goalsAgainst": 2,
-            "halfFor": 2,
-            "halfAgainst": 1,
-            "firstGoal": "for",
-            "firstGoalMinute": null
-          },
-          {
             "fixtureId": 558501,
             "kickoff": "2026-12-05T17:00:00Z",
             "competition": "SA",
@@ -39775,6 +39778,21 @@
             "halfFor": 0,
             "halfAgainst": 2,
             "firstGoal": "against",
+            "firstGoalMinute": null
+          },
+          {
+            "fixtureId": 558604,
+            "kickoff": "2026-09-12T13:00:00Z",
+            "competition": "SA",
+            "venue": "away",
+            "opponent": "GEN",
+            "opponentName": "Genoa",
+            "opponentLogo": "https://crests.football-data.org/107.png",
+            "goalsFor": 1,
+            "goalsAgainst": 1,
+            "halfFor": 1,
+            "halfAgainst": 0,
+            "firstGoal": "for",
             "firstGoalMinute": null
           }
         ]
@@ -59172,21 +59190,6 @@
         },
         "matches": [
           {
-            "fixtureId": 558491,
-            "kickoff": "2026-12-11T19:45:00Z",
-            "competition": "SA",
-            "venue": "home",
-            "opponent": "FRO",
-            "opponentName": "Frosinone",
-            "opponentLogo": "https://crests.football-data.org/470.png",
-            "goalsFor": 2,
-            "goalsAgainst": 3,
-            "halfFor": 1,
-            "halfAgainst": 2,
-            "firstGoal": "against",
-            "firstGoalMinute": null
-          },
-          {
             "fixtureId": 558500,
             "kickoff": "2026-12-06T17:00:00Z",
             "competition": "SA",
@@ -59319,6 +59322,21 @@
             "halfFor": 1,
             "halfAgainst": 1,
             "firstGoal": null,
+            "firstGoalMinute": null
+          },
+          {
+            "fixtureId": 558589,
+            "kickoff": "2026-09-19T13:00:00Z",
+            "competition": "SA",
+            "venue": "home",
+            "opponent": "CAG",
+            "opponentName": "Cagliari",
+            "opponentLogo": "https://crests.football-data.org/104.png",
+            "goalsFor": 0,
+            "goalsAgainst": 1,
+            "halfFor": 0,
+            "halfAgainst": 0,
+            "firstGoal": "against",
             "firstGoalMinute": null
           }
         ]
@@ -91974,21 +91992,6 @@
         },
         "matches": [
           {
-            "fixtureId": 558491,
-            "kickoff": "2026-12-11T19:45:00Z",
-            "competition": "SA",
-            "venue": "away",
-            "opponent": "UDI",
-            "opponentName": "Udinese",
-            "opponentLogo": "https://crests.football-data.org/115.png",
-            "goalsFor": 3,
-            "goalsAgainst": 2,
-            "halfFor": 2,
-            "halfAgainst": 1,
-            "firstGoal": "for",
-            "firstGoalMinute": null
-          },
-          {
             "fixtureId": 558501,
             "kickoff": "2026-12-05T17:00:00Z",
             "competition": "SA",
@@ -92121,6 +92124,21 @@
             "halfFor": 0,
             "halfAgainst": 2,
             "firstGoal": "against",
+            "firstGoalMinute": null
+          },
+          {
+            "fixtureId": 558604,
+            "kickoff": "2026-09-12T13:00:00Z",
+            "competition": "SA",
+            "venue": "away",
+            "opponent": "GEN",
+            "opponentName": "Genoa",
+            "opponentLogo": "https://crests.football-data.org/107.png",
+            "goalsFor": 1,
+            "goalsAgainst": 1,
+            "halfFor": 1,
+            "halfAgainst": 0,
+            "firstGoal": "for",
             "firstGoalMinute": null
           }
         ]
@@ -96558,21 +96576,6 @@
         },
         "matches": [
           {
-            "fixtureId": 558491,
-            "kickoff": "2026-12-11T19:45:00Z",
-            "competition": "SA",
-            "venue": "home",
-            "opponent": "FRO",
-            "opponentName": "Frosinone",
-            "opponentLogo": "https://crests.football-data.org/470.png",
-            "goalsFor": 2,
-            "goalsAgainst": 3,
-            "halfFor": 1,
-            "halfAgainst": 2,
-            "firstGoal": "against",
-            "firstGoalMinute": null
-          },
-          {
             "fixtureId": 558500,
             "kickoff": "2026-12-06T17:00:00Z",
             "competition": "SA",
@@ -96705,6 +96708,21 @@
             "halfFor": 1,
             "halfAgainst": 1,
             "firstGoal": null,
+            "firstGoalMinute": null
+          },
+          {
+            "fixtureId": 558589,
+            "kickoff": "2026-09-19T13:00:00Z",
+            "competition": "SA",
+            "venue": "home",
+            "opponent": "CAG",
+            "opponentName": "Cagliari",
+            "opponentLogo": "https://crests.football-data.org/104.png",
+            "goalsFor": 0,
+            "goalsAgainst": 1,
+            "halfFor": 0,
+            "halfAgainst": 0,
+            "firstGoal": "against",
             "firstGoalMinute": null
           }
         ]
@@ -106008,21 +106026,6 @@
         },
         "matches": [
           {
-            "fixtureId": 558491,
-            "kickoff": "2026-12-11T19:45:00Z",
-            "competition": "SA",
-            "venue": "away",
-            "opponent": "UDI",
-            "opponentName": "Udinese",
-            "opponentLogo": "https://crests.football-data.org/115.png",
-            "goalsFor": 3,
-            "goalsAgainst": 2,
-            "halfFor": 2,
-            "halfAgainst": 1,
-            "firstGoal": "for",
-            "firstGoalMinute": null
-          },
-          {
             "fixtureId": 558501,
             "kickoff": "2026-12-05T17:00:00Z",
             "competition": "SA",
@@ -106155,6 +106158,21 @@
             "halfFor": 0,
             "halfAgainst": 2,
             "firstGoal": "against",
+            "firstGoalMinute": null
+          },
+          {
+            "fixtureId": 558604,
+            "kickoff": "2026-09-12T13:00:00Z",
+            "competition": "SA",
+            "venue": "away",
+            "opponent": "GEN",
+            "opponentName": "Genoa",
+            "opponentLogo": "https://crests.football-data.org/107.png",
+            "goalsFor": 1,
+            "goalsAgainst": 1,
+            "halfFor": 1,
+            "halfAgainst": 0,
+            "firstGoal": "for",
             "firstGoalMinute": null
           }
         ]
@@ -109143,21 +109161,6 @@
         },
         "matches": [
           {
-            "fixtureId": 558491,
-            "kickoff": "2026-12-11T19:45:00Z",
-            "competition": "SA",
-            "venue": "home",
-            "opponent": "FRO",
-            "opponentName": "Frosinone",
-            "opponentLogo": "https://crests.football-data.org/470.png",
-            "goalsFor": 2,
-            "goalsAgainst": 3,
-            "halfFor": 1,
-            "halfAgainst": 2,
-            "firstGoal": "against",
-            "firstGoalMinute": null
-          },
-          {
             "fixtureId": 558500,
             "kickoff": "2026-12-06T17:00:00Z",
             "competition": "SA",
@@ -109290,6 +109293,21 @@
             "halfFor": 1,
             "halfAgainst": 1,
             "firstGoal": null,
+            "firstGoalMinute": null
+          },
+          {
+            "fixtureId": 558589,
+            "kickoff": "2026-09-19T13:00:00Z",
+            "competition": "SA",
+            "venue": "home",
+            "opponent": "CAG",
+            "opponentName": "Cagliari",
+            "opponentLogo": "https://crests.football-data.org/104.png",
+            "goalsFor": 0,
+            "goalsAgainst": 1,
+            "halfFor": 0,
+            "halfAgainst": 0,
+            "firstGoal": "against",
             "firstGoalMinute": null
           }
         ]
@@ -111033,21 +111051,6 @@
         },
         "matches": [
           {
-            "fixtureId": 558491,
-            "kickoff": "2026-12-11T19:45:00Z",
-            "competition": "SA",
-            "venue": "away",
-            "opponent": "UDI",
-            "opponentName": "Udinese",
-            "opponentLogo": "https://crests.football-data.org/115.png",
-            "goalsFor": 3,
-            "goalsAgainst": 2,
-            "halfFor": 2,
-            "halfAgainst": 1,
-            "firstGoal": "for",
-            "firstGoalMinute": null
-          },
-          {
             "fixtureId": 558501,
             "kickoff": "2026-12-05T17:00:00Z",
             "competition": "SA",
@@ -111180,6 +111183,21 @@
             "halfFor": 0,
             "halfAgainst": 2,
             "firstGoal": "against",
+            "firstGoalMinute": null
+          },
+          {
+            "fixtureId": 558604,
+            "kickoff": "2026-09-12T13:00:00Z",
+            "competition": "SA",
+            "venue": "away",
+            "opponent": "GEN",
+            "opponentName": "Genoa",
+            "opponentLogo": "https://crests.football-data.org/107.png",
+            "goalsFor": 1,
+            "goalsAgainst": 1,
+            "halfFor": 1,
+            "halfAgainst": 0,
+            "firstGoal": "for",
             "firstGoalMinute": null
           }
         ]
@@ -126494,21 +126512,6 @@
         },
         "matches": [
           {
-            "fixtureId": 558491,
-            "kickoff": "2026-12-11T19:45:00Z",
-            "competition": "SA",
-            "venue": "home",
-            "opponent": "FRO",
-            "opponentName": "Frosinone",
-            "opponentLogo": "https://crests.football-data.org/470.png",
-            "goalsFor": 2,
-            "goalsAgainst": 3,
-            "halfFor": 1,
-            "halfAgainst": 2,
-            "firstGoal": "against",
-            "firstGoalMinute": null
-          },
-          {
             "fixtureId": 558500,
             "kickoff": "2026-12-06T17:00:00Z",
             "competition": "SA",
@@ -126641,6 +126644,21 @@
             "halfFor": 1,
             "halfAgainst": 1,
             "firstGoal": null,
+            "firstGoalMinute": null
+          },
+          {
+            "fixtureId": 558589,
+            "kickoff": "2026-09-19T13:00:00Z",
+            "competition": "SA",
+            "venue": "home",
+            "opponent": "CAG",
+            "opponentName": "Cagliari",
+            "opponentLogo": "https://crests.football-data.org/104.png",
+            "goalsFor": 0,
+            "goalsAgainst": 1,
+            "halfFor": 0,
+            "halfAgainst": 0,
+            "firstGoal": "against",
             "firstGoalMinute": null
           }
         ]
