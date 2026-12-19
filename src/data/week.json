@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T09:38:28.237Z",
+  "generatedAt": "2026-12-19T15:15:18.548Z",
   "weekStart": "2026-12-14",
   "fixtures": [
     {
@@ -3706,7 +3706,7 @@
       "leagueId": 39,
       "round": "Matchday 16",
       "kickoff": "2026-12-19T12:30:00Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "team": {
           "id": 402,
@@ -4077,7 +4077,16 @@
           "halfAway": 2
         }
       ],
-      "result": null
+      "result": {
+        "goalsHome": 1,
+        "goalsAway": 4,
+        "halfHome": 1,
+        "halfAway": 1,
+        "firstGoal": null,
+        "firstGoalMinute": null,
+        "firstScorer": null,
+        "period": null
+      }
     },
     {
       "id": 562014,
@@ -5813,7 +5822,7 @@
       "leagueId": 140,
       "round": "Matchday 17",
       "kickoff": "2026-12-19T13:00:00Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "team": {
           "id": 559,
@@ -6135,14 +6144,23 @@
         ]
       },
       "h2h": [],
-      "result": null
+      "result": {
+        "goalsHome": 4,
+        "goalsAway": 0,
+        "halfHome": 2,
+        "halfAway": 0,
+        "firstGoal": "home",
+        "firstGoalMinute": null,
+        "firstScorer": null,
+        "period": null
+      }
     },
     {
       "id": 558480,
       "leagueId": 135,
       "round": "Matchday 16",
       "kickoff": "2026-12-19T14:00:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "team": {
           "id": 471,
@@ -6489,14 +6507,23 @@
           "halfAway": 1
         }
       ],
-      "result": null
+      "result": {
+        "goalsHome": 0,
+        "goalsAway": 1,
+        "halfHome": 0,
+        "halfAway": 1,
+        "firstGoal": "away",
+        "firstGoalMinute": null,
+        "firstScorer": null,
+        "period": "LIVE"
+      }
     },
     {
       "id": 565895,
       "leagueId": 78,
       "round": "Matchday 14",
       "kickoff": "2026-12-19T14:30:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "team": {
           "id": 719,
@@ -6818,14 +6845,23 @@
         ]
       },
       "h2h": [],
-      "result": null
+      "result": {
+        "goalsHome": 0,
+        "goalsAway": 0,
+        "halfHome": null,
+        "halfAway": null,
+        "firstGoal": null,
+        "firstGoalMinute": null,
+        "firstScorer": null,
+        "period": "LIVE"
+      }
     },
     {
       "id": 565896,
       "leagueId": 78,
       "round": "Matchday 14",
       "kickoff": "2026-12-19T14:30:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "team": {
           "id": 3,
@@ -7196,14 +7232,23 @@
           "halfAway": 1
         }
       ],
-      "result": null
+      "result": {
+        "goalsHome": 1,
+        "goalsAway": 0,
+        "halfHome": null,
+        "halfAway": null,
+        "firstGoal": "home",
+        "firstGoalMinute": null,
+        "firstScorer": null,
+        "period": "LIVE"
+      }
     },
     {
       "id": 565899,
       "leagueId": 78,
       "round": "Matchday 14",
       "kickoff": "2026-12-19T14:30:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "team": {
           "id": 15,
@@ -7550,14 +7595,23 @@
           "halfAway": 0
         }
       ],
-      "result": null
+      "result": {
+        "goalsHome": 2,
+        "goalsAway": 1,
+        "halfHome": null,
+        "halfAway": null,
+        "firstGoal": null,
+        "firstGoalMinute": null,
+        "firstScorer": null,
+        "period": "LIVE"
+      }
     },
     {
       "id": 565901,
       "leagueId": 78,
       "round": "Matchday 14",
       "kickoff": "2026-12-19T14:30:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "team": {
           "id": 16,
@@ -7879,14 +7933,23 @@
         ]
       },
       "h2h": [],
-      "result": null
+      "result": {
+        "goalsHome": 0,
+        "goalsAway": 1,
+        "halfHome": null,
+        "halfAway": null,
+        "firstGoal": "away",
+        "firstGoalMinute": null,
+        "firstScorer": null,
+        "period": "LIVE"
+      }
     },
     {
       "id": 560692,
       "leagueId": 39,
       "round": "Matchday 16",
       "kickoff": "2026-12-19T15:00:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "team": {
           "id": 341,
@@ -8233,14 +8296,23 @@
           "halfAway": 0
         }
       ],
-      "result": null
+      "result": {
+        "goalsHome": 0,
+        "goalsAway": 0,
+        "halfHome": null,
+        "halfAway": null,
+        "firstGoal": null,
+        "firstGoalMinute": null,
+        "firstScorer": null,
+        "period": "LIVE"
+      }
     },
     {
       "id": 560696,
       "leagueId": 39,
       "round": "Matchday 16",
       "kickoff": "2026-12-19T15:00:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "team": {
           "id": 65,
@@ -8562,14 +8634,23 @@
         ]
       },
       "h2h": [],
-      "result": null
+      "result": {
+        "goalsHome": 0,
+        "goalsAway": 0,
+        "halfHome": null,
+        "halfAway": null,
+        "firstGoal": null,
+        "firstGoalMinute": null,
+        "firstScorer": null,
+        "period": "LIVE"
+      }
     },
     {
       "id": 560698,
       "leagueId": 39,
       "round": "Matchday 16",
       "kickoff": "2026-12-19T15:00:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "team": {
           "id": 1044,
@@ -8891,7 +8972,16 @@
         ]
       },
       "h2h": [],
-      "result": null
+      "result": {
+        "goalsHome": 0,
+        "goalsAway": 0,
+        "halfHome": null,
+        "halfAway": null,
+        "firstGoal": null,
+        "firstGoalMinute": null,
+        "firstScorer": null,
+        "period": "LIVE"
+      }
     },
     {
       "id": 562013,
@@ -27088,6 +27178,21 @@
         },
         "matches": [
           {
+            "fixtureId": 562024,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "ELC",
+            "venue": "away",
+            "opponent": "WAT",
+            "opponentName": "Watford",
+            "opponentLogo": "https://crests.football-data.org/346.png",
+            "goalsFor": 2,
+            "goalsAgainst": 3,
+            "halfFor": 1,
+            "halfAgainst": 3,
+            "firstGoal": "against",
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 562006,
             "kickoff": "2026-12-11T20:00:00Z",
             "competition": "ELC",
@@ -27402,21 +27507,6 @@
         },
         "matches": [
           {
-            "fixtureId": 562021,
-            "kickoff": "2026-12-18T20:00:00Z",
-            "competition": "ELC",
-            "venue": "away",
-            "opponent": "WBA",
-            "opponentName": "West Brom",
-            "opponentLogo": "https://crests.football-data.org/74.png",
-            "goalsFor": 0,
-            "goalsAgainst": 2,
-            "halfFor": 0,
-            "halfAgainst": 1,
-            "firstGoal": "against",
-            "firstGoalMinute": null
-          },
-          {
             "fixtureId": 562010,
             "kickoff": "2026-12-12T15:00:00Z",
             "competition": "ELC",
@@ -27549,6 +27639,21 @@
             "halfFor": 1,
             "halfAgainst": 0,
             "firstGoal": "for",
+            "firstGoalMinute": null
+          },
+          {
+            "fixtureId": 541254,
+            "kickoff": "2026-05-02T11:30:00Z",
+            "competition": "ELC",
+            "venue": "away",
+            "opponent": "DER",
+            "opponentName": "Derby County",
+            "opponentLogo": "https://crests.football-data.org/342.png",
+            "goalsFor": 2,
+            "goalsAgainst": 1,
+            "halfFor": 0,
+            "halfAgainst": 1,
+            "firstGoal": "against",
             "firstGoalMinute": null
           }
         ]
@@ -29050,6 +29155,21 @@
         },
         "matches": [
           {
+            "fixtureId": 560695,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "PL",
+            "venue": "home",
+            "opponent": "NEW",
+            "opponentName": "Newcastle",
+            "opponentLogo": "https://crests.football-data.org/67.png",
+            "goalsFor": 1,
+            "goalsAgainst": 4,
+            "halfFor": 1,
+            "halfAgainst": 1,
+            "firstGoal": null,
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 560691,
             "kickoff": "2026-12-12T15:00:00Z",
             "competition": "PL",
@@ -29167,21 +29287,6 @@
             "halfFor": 0,
             "halfAgainst": 1,
             "firstGoal": "against",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 560611,
-            "kickoff": "2026-10-17T14:00:00Z",
-            "competition": "PL",
-            "venue": "home",
-            "opponent": "LIV",
-            "opponentName": "Liverpool",
-            "opponentLogo": "https://crests.football-data.org/64.png",
-            "goalsFor": 1,
-            "goalsAgainst": 2,
-            "halfFor": 1,
-            "halfAgainst": 0,
-            "firstGoal": "for",
             "firstGoalMinute": null
           },
           {
@@ -29404,6 +29509,21 @@
         },
         "matches": [
           {
+            "fixtureId": 562024,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "ELC",
+            "venue": "home",
+            "opponent": "BOL",
+            "opponentName": "Bolton",
+            "opponentLogo": "https://crests.football-data.org/60.png",
+            "goalsFor": 3,
+            "goalsAgainst": 2,
+            "halfFor": 3,
+            "halfAgainst": 1,
+            "firstGoal": "for",
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 562004,
             "kickoff": "2026-12-12T12:30:00Z",
             "competition": "ELC",
@@ -29536,21 +29656,6 @@
             "halfFor": 2,
             "halfAgainst": 0,
             "firstGoal": "for",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 541262,
-            "kickoff": "2026-05-02T11:30:00Z",
-            "competition": "ELC",
-            "venue": "home",
-            "opponent": "COV",
-            "opponentName": "Coventry City",
-            "opponentLogo": "https://crests.football-data.org/1076.png",
-            "goalsFor": 0,
-            "goalsAgainst": 4,
-            "halfFor": 0,
-            "halfAgainst": 2,
-            "firstGoal": "against",
             "firstGoalMinute": null
           }
         ]
@@ -29782,6 +29887,21 @@
         },
         "matches": [
           {
+            "fixtureId": 562022,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "ELC",
+            "venue": "home",
+            "opponent": "WHU",
+            "opponentName": "West Ham",
+            "opponentLogo": "https://crests.football-data.org/563.png",
+            "goalsFor": 0,
+            "goalsAgainst": 2,
+            "halfFor": 0,
+            "halfAgainst": 1,
+            "firstGoal": "against",
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 562009,
             "kickoff": "2026-12-12T15:00:00Z",
             "competition": "ELC",
@@ -29915,21 +30035,6 @@
             "halfAgainst": 0,
             "firstGoal": "for",
             "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 561803,
-            "kickoff": "2026-09-01T19:00:00Z",
-            "competition": "ELC",
-            "venue": "home",
-            "opponent": "SOU",
-            "opponentName": "Southampton",
-            "opponentLogo": "https://crests.football-data.org/340.png",
-            "goalsFor": 1,
-            "goalsAgainst": 1,
-            "halfFor": 0,
-            "halfAgainst": 1,
-            "firstGoal": "against",
-            "firstGoalMinute": null
           }
         ]
       },
@@ -29975,6 +30080,21 @@
           "logo": "https://crests.football-data.org/563.png"
         },
         "matches": [
+          {
+            "fixtureId": 562022,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "ELC",
+            "venue": "away",
+            "opponent": "BIR",
+            "opponentName": "Birmingham",
+            "opponentLogo": "https://crests.football-data.org/332.png",
+            "goalsFor": 2,
+            "goalsAgainst": 0,
+            "halfFor": 1,
+            "halfAgainst": 0,
+            "firstGoal": "for",
+            "firstGoalMinute": null
+          },
           {
             "fixtureId": 562002,
             "kickoff": "2026-12-12T15:00:00Z",
@@ -30108,21 +30228,6 @@
             "halfFor": 1,
             "halfAgainst": 1,
             "firstGoal": null,
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 538153,
-            "kickoff": "2026-05-17T16:30:00Z",
-            "competition": "PL",
-            "venue": "away",
-            "opponent": "NEW",
-            "opponentName": "Newcastle",
-            "opponentLogo": "https://crests.football-data.org/67.png",
-            "goalsFor": 1,
-            "goalsAgainst": 3,
-            "halfFor": 0,
-            "halfAgainst": 2,
-            "firstGoal": "against",
             "firstGoalMinute": null
           }
         ]
@@ -30465,6 +30570,21 @@
         },
         "matches": [
           {
+            "fixtureId": 562023,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "ELC",
+            "venue": "home",
+            "opponent": "PNE",
+            "opponentName": "Preston NE",
+            "opponentLogo": "https://crests.football-data.org/1081.png",
+            "goalsFor": 1,
+            "goalsAgainst": 1,
+            "halfFor": 1,
+            "halfAgainst": 0,
+            "firstGoal": "for",
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 562001,
             "kickoff": "2026-12-12T15:00:00Z",
             "competition": "ELC",
@@ -30597,21 +30717,6 @@
             "halfFor": 3,
             "halfAgainst": 0,
             "firstGoal": "for",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 561860,
-            "kickoff": "2026-10-10T11:30:00Z",
-            "competition": "ELC",
-            "venue": "home",
-            "opponent": "NOR",
-            "opponentName": "Norwich",
-            "opponentLogo": "https://crests.football-data.org/68.png",
-            "goalsFor": 2,
-            "goalsAgainst": 1,
-            "halfFor": 0,
-            "halfAgainst": 1,
-            "firstGoal": "against",
             "firstGoalMinute": null
           }
         ]
@@ -30794,6 +30899,21 @@
         },
         "matches": [
           {
+            "fixtureId": 562014,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "ELC",
+            "venue": "home",
+            "opponent": "CAR",
+            "opponentName": "Cardiff",
+            "opponentLogo": "https://crests.football-data.org/715.png",
+            "goalsFor": 1,
+            "goalsAgainst": 4,
+            "halfFor": 1,
+            "halfAgainst": 1,
+            "firstGoal": null,
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 562002,
             "kickoff": "2026-12-12T15:00:00Z",
             "competition": "ELC",
@@ -30926,21 +31046,6 @@
             "halfFor": 1,
             "halfAgainst": 1,
             "firstGoal": null,
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 541253,
-            "kickoff": "2026-05-02T11:30:00Z",
-            "competition": "ELC",
-            "venue": "home",
-            "opponent": "STK",
-            "opponentName": "Stoke",
-            "opponentLogo": "https://crests.football-data.org/70.png",
-            "goalsFor": 2,
-            "goalsAgainst": 0,
-            "halfFor": 1,
-            "halfAgainst": 0,
-            "firstGoal": "for",
             "firstGoalMinute": null
           }
         ]
@@ -31366,6 +31471,21 @@
         },
         "matches": [
           {
+            "fixtureId": 562014,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "ELC",
+            "venue": "away",
+            "opponent": "BRI",
+            "opponentName": "Bristol City",
+            "opponentLogo": "https://crests.football-data.org/387.png",
+            "goalsFor": 4,
+            "goalsAgainst": 1,
+            "halfFor": 1,
+            "halfAgainst": 1,
+            "firstGoal": null,
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 562012,
             "kickoff": "2026-12-12T15:00:00Z",
             "competition": "ELC",
@@ -31499,21 +31619,6 @@
             "halfAgainst": 2,
             "firstGoal": "against",
             "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 500965,
-            "kickoff": "2025-05-03T11:30:00Z",
-            "competition": "ELC",
-            "venue": "away",
-            "opponent": "NOR",
-            "opponentName": "Norwich",
-            "opponentLogo": "https://crests.football-data.org/68.png",
-            "goalsFor": 2,
-            "goalsAgainst": 4,
-            "halfFor": 0,
-            "halfAgainst": 3,
-            "firstGoal": "against",
-            "firstGoalMinute": null
           }
         ]
       },
@@ -31525,6 +31630,21 @@
           "logo": "https://crests.football-data.org/384.png"
         },
         "matches": [
+          {
+            "fixtureId": 562016,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "ELC",
+            "venue": "home",
+            "opponent": "CHA",
+            "opponentName": "Charlton",
+            "opponentLogo": "https://crests.football-data.org/348.png",
+            "goalsFor": 1,
+            "goalsAgainst": 1,
+            "halfFor": 1,
+            "halfAgainst": 1,
+            "firstGoal": null,
+            "firstGoalMinute": null
+          },
           {
             "fixtureId": 562011,
             "kickoff": "2026-12-12T15:00:00Z",
@@ -31658,21 +31778,6 @@
             "halfFor": 3,
             "halfAgainst": 0,
             "firstGoal": "for",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 561871,
-            "kickoff": "2026-10-13T18:45:00Z",
-            "competition": "ELC",
-            "venue": "home",
-            "opponent": "SWA",
-            "opponentName": "Swansea",
-            "opponentLogo": "https://crests.football-data.org/72.png",
-            "goalsFor": 0,
-            "goalsAgainst": 1,
-            "halfFor": 0,
-            "halfAgainst": 0,
-            "firstGoal": "against",
             "firstGoalMinute": null
           }
         ]
@@ -31865,21 +31970,6 @@
         },
         "matches": [
           {
-            "fixtureId": 562021,
-            "kickoff": "2026-12-18T20:00:00Z",
-            "competition": "ELC",
-            "venue": "home",
-            "opponent": "SHE",
-            "opponentName": "Sheffield Utd",
-            "opponentLogo": "https://crests.football-data.org/356.png",
-            "goalsFor": 2,
-            "goalsAgainst": 0,
-            "halfFor": 1,
-            "halfAgainst": 0,
-            "firstGoal": "for",
-            "firstGoalMinute": null
-          },
-          {
             "fixtureId": 562005,
             "kickoff": "2026-12-12T12:30:00Z",
             "competition": "ELC",
@@ -32013,6 +32103,21 @@
             "halfAgainst": 1,
             "firstGoal": null,
             "firstGoalMinute": null
+          },
+          {
+            "fixtureId": 541251,
+            "kickoff": "2026-04-25T11:30:00Z",
+            "competition": "ELC",
+            "venue": "home",
+            "opponent": "IPS",
+            "opponentName": "Ipswich Town",
+            "opponentLogo": "https://crests.football-data.org/349.png",
+            "goalsFor": 0,
+            "goalsAgainst": 0,
+            "halfFor": 0,
+            "halfAgainst": 0,
+            "firstGoal": null,
+            "firstGoalMinute": null
           }
         ]
       },
@@ -32033,6 +32138,21 @@
           "logo": "https://crests.football-data.org/1081.png"
         },
         "matches": [
+          {
+            "fixtureId": 562023,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "ELC",
+            "venue": "away",
+            "opponent": "SWA",
+            "opponentName": "Swansea",
+            "opponentLogo": "https://crests.football-data.org/72.png",
+            "goalsFor": 1,
+            "goalsAgainst": 1,
+            "halfFor": 0,
+            "halfAgainst": 1,
+            "firstGoal": "against",
+            "firstGoalMinute": null
+          },
           {
             "fixtureId": 562003,
             "kickoff": "2026-12-12T12:30:00Z",
@@ -32166,21 +32286,6 @@
             "halfFor": 0,
             "halfAgainst": 1,
             "firstGoal": "against",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 541248,
-            "kickoff": "2026-04-25T14:00:00Z",
-            "competition": "ELC",
-            "venue": "away",
-            "opponent": "SHE",
-            "opponentName": "Sheffield Utd",
-            "opponentLogo": "https://crests.football-data.org/356.png",
-            "goalsFor": 3,
-            "goalsAgainst": 2,
-            "halfFor": 2,
-            "halfAgainst": 0,
-            "firstGoal": "for",
             "firstGoalMinute": null
           }
         ]
@@ -32412,6 +32517,21 @@
         },
         "matches": [
           {
+            "fixtureId": 562016,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "ELC",
+            "venue": "away",
+            "opponent": "MIL",
+            "opponentName": "Millwall",
+            "opponentLogo": "https://crests.football-data.org/384.png",
+            "goalsFor": 1,
+            "goalsAgainst": 1,
+            "halfFor": 1,
+            "halfAgainst": 1,
+            "firstGoal": null,
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 562001,
             "kickoff": "2026-12-12T15:00:00Z",
             "competition": "ELC",
@@ -32544,21 +32664,6 @@
             "halfFor": 0,
             "halfAgainst": 2,
             "firstGoal": "against",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 541261,
-            "kickoff": "2026-05-02T11:30:00Z",
-            "competition": "ELC",
-            "venue": "away",
-            "opponent": "SWA",
-            "opponentName": "Swansea",
-            "opponentLogo": "https://crests.football-data.org/72.png",
-            "goalsFor": 1,
-            "goalsAgainst": 3,
-            "halfFor": 0,
-            "halfAgainst": 0,
-            "firstGoal": null,
             "firstGoalMinute": null
           }
         ]
@@ -33095,6 +33200,21 @@
         },
         "matches": [
           {
+            "fixtureId": 560695,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "PL",
+            "venue": "away",
+            "opponent": "BRE",
+            "opponentName": "Brentford",
+            "opponentLogo": "https://crests.football-data.org/402.png",
+            "goalsFor": 4,
+            "goalsAgainst": 1,
+            "halfFor": 1,
+            "halfAgainst": 1,
+            "firstGoal": null,
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 560686,
             "kickoff": "2026-12-12T15:00:00Z",
             "competition": "PL",
@@ -33224,21 +33344,6 @@
             "opponentLogo": "https://crests.football-data.org/58.png",
             "goalsFor": 0,
             "goalsAgainst": 1,
-            "halfFor": 0,
-            "halfAgainst": 1,
-            "firstGoal": "against",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 560597,
-            "kickoff": "2026-10-12T19:00:00Z",
-            "competition": "PL",
-            "venue": "away",
-            "opponent": "COV",
-            "opponentName": "Coventry City",
-            "opponentLogo": "https://crests.football-data.org/1076.png",
-            "goalsFor": 1,
-            "goalsAgainst": 4,
             "halfFor": 0,
             "halfAgainst": 1,
             "firstGoal": "against",
@@ -37497,21 +37602,6 @@
         },
         "matches": [
           {
-            "fixtureId": 562021,
-            "kickoff": "2026-12-18T20:00:00Z",
-            "competition": "ELC",
-            "venue": "home",
-            "opponent": "SHE",
-            "opponentName": "Sheffield Utd",
-            "opponentLogo": "https://crests.football-data.org/356.png",
-            "goalsFor": 2,
-            "goalsAgainst": 0,
-            "halfFor": 1,
-            "halfAgainst": 0,
-            "firstGoal": "for",
-            "firstGoalMinute": null
-          },
-          {
             "fixtureId": 562005,
             "kickoff": "2026-12-12T12:30:00Z",
             "competition": "ELC",
@@ -37645,6 +37735,21 @@
             "halfAgainst": 1,
             "firstGoal": null,
             "firstGoalMinute": null
+          },
+          {
+            "fixtureId": 541251,
+            "kickoff": "2026-04-25T11:30:00Z",
+            "competition": "ELC",
+            "venue": "home",
+            "opponent": "IPS",
+            "opponentName": "Ipswich Town",
+            "opponentLogo": "https://crests.football-data.org/349.png",
+            "goalsFor": 0,
+            "goalsAgainst": 0,
+            "halfFor": 0,
+            "halfAgainst": 0,
+            "firstGoal": null,
+            "firstGoalMinute": null
           }
         ]
       },
@@ -37656,6 +37761,21 @@
           "logo": "https://crests.football-data.org/1081.png"
         },
         "matches": [
+          {
+            "fixtureId": 562023,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "ELC",
+            "venue": "away",
+            "opponent": "SWA",
+            "opponentName": "Swansea",
+            "opponentLogo": "https://crests.football-data.org/72.png",
+            "goalsFor": 1,
+            "goalsAgainst": 1,
+            "halfFor": 0,
+            "halfAgainst": 1,
+            "firstGoal": "against",
+            "firstGoalMinute": null
+          },
           {
             "fixtureId": 562003,
             "kickoff": "2026-12-12T12:30:00Z",
@@ -37789,21 +37909,6 @@
             "halfFor": 0,
             "halfAgainst": 1,
             "firstGoal": "against",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 541248,
-            "kickoff": "2026-04-25T14:00:00Z",
-            "competition": "ELC",
-            "venue": "away",
-            "opponent": "SHE",
-            "opponentName": "Sheffield Utd",
-            "opponentLogo": "https://crests.football-data.org/356.png",
-            "goalsFor": 3,
-            "goalsAgainst": 2,
-            "halfFor": 2,
-            "halfAgainst": 0,
-            "firstGoal": "for",
             "firstGoalMinute": null
           }
         ]
@@ -38047,21 +38152,6 @@
         },
         "matches": [
           {
-            "fixtureId": 562021,
-            "kickoff": "2026-12-18T20:00:00Z",
-            "competition": "ELC",
-            "venue": "away",
-            "opponent": "WBA",
-            "opponentName": "West Brom",
-            "opponentLogo": "https://crests.football-data.org/74.png",
-            "goalsFor": 0,
-            "goalsAgainst": 2,
-            "halfFor": 0,
-            "halfAgainst": 1,
-            "firstGoal": "against",
-            "firstGoalMinute": null
-          },
-          {
             "fixtureId": 562010,
             "kickoff": "2026-12-12T15:00:00Z",
             "competition": "ELC",
@@ -38195,6 +38285,21 @@
             "halfAgainst": 0,
             "firstGoal": "for",
             "firstGoalMinute": null
+          },
+          {
+            "fixtureId": 541254,
+            "kickoff": "2026-05-02T11:30:00Z",
+            "competition": "ELC",
+            "venue": "away",
+            "opponent": "DER",
+            "opponentName": "Derby County",
+            "opponentLogo": "https://crests.football-data.org/342.png",
+            "goalsFor": 2,
+            "goalsAgainst": 1,
+            "halfFor": 0,
+            "halfAgainst": 1,
+            "firstGoal": "against",
+            "firstGoalMinute": null
           }
         ]
       },
@@ -38276,6 +38381,21 @@
           "logo": "https://crests.football-data.org/72.png"
         },
         "matches": [
+          {
+            "fixtureId": 562023,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "ELC",
+            "venue": "home",
+            "opponent": "PNE",
+            "opponentName": "Preston NE",
+            "opponentLogo": "https://crests.football-data.org/1081.png",
+            "goalsFor": 1,
+            "goalsAgainst": 1,
+            "halfFor": 1,
+            "halfAgainst": 0,
+            "firstGoal": "for",
+            "firstGoalMinute": null
+          },
           {
             "fixtureId": 562001,
             "kickoff": "2026-12-12T15:00:00Z",
@@ -38409,21 +38529,6 @@
             "halfFor": 3,
             "halfAgainst": 0,
             "firstGoal": "for",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 561860,
-            "kickoff": "2026-10-10T11:30:00Z",
-            "competition": "ELC",
-            "venue": "home",
-            "opponent": "NOR",
-            "opponentName": "Norwich",
-            "opponentLogo": "https://crests.football-data.org/68.png",
-            "goalsFor": 2,
-            "goalsAgainst": 1,
-            "halfFor": 0,
-            "halfAgainst": 1,
-            "firstGoal": "against",
             "firstGoalMinute": null
           }
         ]
@@ -38667,6 +38772,21 @@
         },
         "matches": [
           {
+            "fixtureId": 562024,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "ELC",
+            "venue": "home",
+            "opponent": "BOL",
+            "opponentName": "Bolton",
+            "opponentLogo": "https://crests.football-data.org/60.png",
+            "goalsFor": 3,
+            "goalsAgainst": 2,
+            "halfFor": 3,
+            "halfAgainst": 1,
+            "firstGoal": "for",
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 562004,
             "kickoff": "2026-12-12T12:30:00Z",
             "competition": "ELC",
@@ -38799,21 +38919,6 @@
             "halfFor": 2,
             "halfAgainst": 0,
             "firstGoal": "for",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 541262,
-            "kickoff": "2026-05-02T11:30:00Z",
-            "competition": "ELC",
-            "venue": "home",
-            "opponent": "COV",
-            "opponentName": "Coventry City",
-            "opponentLogo": "https://crests.football-data.org/1076.png",
-            "goalsFor": 0,
-            "goalsAgainst": 4,
-            "halfFor": 0,
-            "halfAgainst": 2,
-            "firstGoal": "against",
             "firstGoalMinute": null
           }
         ]
@@ -39169,6 +39274,21 @@
         },
         "matches": [
           {
+            "fixtureId": 562016,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "ELC",
+            "venue": "away",
+            "opponent": "MIL",
+            "opponentName": "Millwall",
+            "opponentLogo": "https://crests.football-data.org/384.png",
+            "goalsFor": 1,
+            "goalsAgainst": 1,
+            "halfFor": 1,
+            "halfAgainst": 1,
+            "firstGoal": null,
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 562001,
             "kickoff": "2026-12-12T15:00:00Z",
             "competition": "ELC",
@@ -39301,21 +39421,6 @@
             "halfFor": 0,
             "halfAgainst": 2,
             "firstGoal": "against",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 541261,
-            "kickoff": "2026-05-02T11:30:00Z",
-            "competition": "ELC",
-            "venue": "away",
-            "opponent": "SWA",
-            "opponentName": "Swansea",
-            "opponentLogo": "https://crests.football-data.org/72.png",
-            "goalsFor": 1,
-            "goalsAgainst": 3,
-            "halfFor": 0,
-            "halfAgainst": 0,
-            "firstGoal": null,
             "firstGoalMinute": null
           }
         ]
@@ -39862,6 +39967,21 @@
         },
         "matches": [
           {
+            "fixtureId": 562024,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "ELC",
+            "venue": "away",
+            "opponent": "WAT",
+            "opponentName": "Watford",
+            "opponentLogo": "https://crests.football-data.org/346.png",
+            "goalsFor": 2,
+            "goalsAgainst": 3,
+            "halfFor": 1,
+            "halfAgainst": 3,
+            "firstGoal": "against",
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 562006,
             "kickoff": "2026-12-11T20:00:00Z",
             "competition": "ELC",
@@ -40029,6 +40149,21 @@
         },
         "matches": [
           {
+            "fixtureId": 562014,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "ELC",
+            "venue": "home",
+            "opponent": "CAR",
+            "opponentName": "Cardiff",
+            "opponentLogo": "https://crests.football-data.org/715.png",
+            "goalsFor": 1,
+            "goalsAgainst": 4,
+            "halfFor": 1,
+            "halfAgainst": 1,
+            "firstGoal": null,
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 562002,
             "kickoff": "2026-12-12T15:00:00Z",
             "competition": "ELC",
@@ -40161,21 +40296,6 @@
             "halfFor": 1,
             "halfAgainst": 1,
             "firstGoal": null,
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 541253,
-            "kickoff": "2026-05-02T11:30:00Z",
-            "competition": "ELC",
-            "venue": "home",
-            "opponent": "STK",
-            "opponentName": "Stoke",
-            "opponentLogo": "https://crests.football-data.org/70.png",
-            "goalsFor": 2,
-            "goalsAgainst": 0,
-            "halfFor": 1,
-            "halfAgainst": 0,
-            "firstGoal": "for",
             "firstGoalMinute": null
           }
         ]
@@ -40419,6 +40539,21 @@
         },
         "matches": [
           {
+            "fixtureId": 562016,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "ELC",
+            "venue": "home",
+            "opponent": "CHA",
+            "opponentName": "Charlton",
+            "opponentLogo": "https://crests.football-data.org/348.png",
+            "goalsFor": 1,
+            "goalsAgainst": 1,
+            "halfFor": 1,
+            "halfAgainst": 1,
+            "firstGoal": null,
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 562011,
             "kickoff": "2026-12-12T15:00:00Z",
             "competition": "ELC",
@@ -40551,21 +40686,6 @@
             "halfFor": 3,
             "halfAgainst": 0,
             "firstGoal": "for",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 561871,
-            "kickoff": "2026-10-13T18:45:00Z",
-            "competition": "ELC",
-            "venue": "home",
-            "opponent": "SWA",
-            "opponentName": "Swansea",
-            "opponentLogo": "https://crests.football-data.org/72.png",
-            "goalsFor": 0,
-            "goalsAgainst": 1,
-            "halfFor": 0,
-            "halfAgainst": 0,
-            "firstGoal": "against",
             "firstGoalMinute": null
           }
         ]
@@ -40809,6 +40929,21 @@
         },
         "matches": [
           {
+            "fixtureId": 562022,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "ELC",
+            "venue": "home",
+            "opponent": "WHU",
+            "opponentName": "West Ham",
+            "opponentLogo": "https://crests.football-data.org/563.png",
+            "goalsFor": 0,
+            "goalsAgainst": 2,
+            "halfFor": 0,
+            "halfAgainst": 1,
+            "firstGoal": "against",
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 562009,
             "kickoff": "2026-12-12T15:00:00Z",
             "competition": "ELC",
@@ -40942,21 +41077,6 @@
             "halfAgainst": 0,
             "firstGoal": "for",
             "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 561803,
-            "kickoff": "2026-09-01T19:00:00Z",
-            "competition": "ELC",
-            "venue": "home",
-            "opponent": "SOU",
-            "opponentName": "Southampton",
-            "opponentLogo": "https://crests.football-data.org/340.png",
-            "goalsFor": 1,
-            "goalsAgainst": 1,
-            "halfFor": 0,
-            "halfAgainst": 1,
-            "firstGoal": "against",
-            "firstGoalMinute": null
           }
         ]
       },
@@ -40968,6 +41088,21 @@
           "logo": "https://crests.football-data.org/715.png"
         },
         "matches": [
+          {
+            "fixtureId": 562014,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "ELC",
+            "venue": "away",
+            "opponent": "BRI",
+            "opponentName": "Bristol City",
+            "opponentLogo": "https://crests.football-data.org/387.png",
+            "goalsFor": 4,
+            "goalsAgainst": 1,
+            "halfFor": 1,
+            "halfAgainst": 1,
+            "firstGoal": null,
+            "firstGoalMinute": null
+          },
           {
             "fixtureId": 562012,
             "kickoff": "2026-12-12T15:00:00Z",
@@ -41100,21 +41235,6 @@
             "goalsAgainst": 3,
             "halfFor": 0,
             "halfAgainst": 2,
-            "firstGoal": "against",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 500965,
-            "kickoff": "2025-05-03T11:30:00Z",
-            "competition": "ELC",
-            "venue": "away",
-            "opponent": "NOR",
-            "opponentName": "Norwich",
-            "opponentLogo": "https://crests.football-data.org/68.png",
-            "goalsFor": 2,
-            "goalsAgainst": 4,
-            "halfFor": 0,
-            "halfAgainst": 3,
             "firstGoal": "against",
             "firstGoalMinute": null
           }
@@ -41689,6 +41809,21 @@
         },
         "matches": [
           {
+            "fixtureId": 562022,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "ELC",
+            "venue": "away",
+            "opponent": "BIR",
+            "opponentName": "Birmingham",
+            "opponentLogo": "https://crests.football-data.org/332.png",
+            "goalsFor": 2,
+            "goalsAgainst": 0,
+            "halfFor": 1,
+            "halfAgainst": 0,
+            "firstGoal": "for",
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 562002,
             "kickoff": "2026-12-12T15:00:00Z",
             "competition": "ELC",
@@ -41821,21 +41956,6 @@
             "halfFor": 1,
             "halfAgainst": 1,
             "firstGoal": null,
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 538153,
-            "kickoff": "2026-05-17T16:30:00Z",
-            "competition": "PL",
-            "venue": "away",
-            "opponent": "NEW",
-            "opponentName": "Newcastle",
-            "opponentLogo": "https://crests.football-data.org/67.png",
-            "goalsFor": 1,
-            "goalsAgainst": 3,
-            "halfFor": 0,
-            "halfAgainst": 2,
-            "firstGoal": "against",
             "firstGoalMinute": null
           }
         ]
@@ -42811,6 +42931,21 @@
         },
         "matches": [
           {
+            "fixtureId": 560695,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "PL",
+            "venue": "home",
+            "opponent": "NEW",
+            "opponentName": "Newcastle",
+            "opponentLogo": "https://crests.football-data.org/67.png",
+            "goalsFor": 1,
+            "goalsAgainst": 4,
+            "halfFor": 1,
+            "halfAgainst": 1,
+            "firstGoal": null,
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 560691,
             "kickoff": "2026-12-12T15:00:00Z",
             "competition": "PL",
@@ -42931,21 +43066,6 @@
             "firstGoalMinute": null
           },
           {
-            "fixtureId": 560611,
-            "kickoff": "2026-10-17T14:00:00Z",
-            "competition": "PL",
-            "venue": "home",
-            "opponent": "LIV",
-            "opponentName": "Liverpool",
-            "opponentLogo": "https://crests.football-data.org/64.png",
-            "goalsFor": 1,
-            "goalsAgainst": 2,
-            "halfFor": 1,
-            "halfAgainst": 0,
-            "firstGoal": "for",
-            "firstGoalMinute": null
-          },
-          {
             "fixtureId": 560601,
             "kickoff": "2026-10-10T14:00:00Z",
             "competition": "PL",
@@ -42979,6 +43099,21 @@
           "logo": "https://crests.football-data.org/67.png"
         },
         "matches": [
+          {
+            "fixtureId": 560695,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "PL",
+            "venue": "away",
+            "opponent": "BRE",
+            "opponentName": "Brentford",
+            "opponentLogo": "https://crests.football-data.org/402.png",
+            "goalsFor": 4,
+            "goalsAgainst": 1,
+            "halfFor": 1,
+            "halfAgainst": 1,
+            "firstGoal": null,
+            "firstGoalMinute": null
+          },
           {
             "fixtureId": 560686,
             "kickoff": "2026-12-12T15:00:00Z",
@@ -43109,21 +43244,6 @@
             "opponentLogo": "https://crests.football-data.org/58.png",
             "goalsFor": 0,
             "goalsAgainst": 1,
-            "halfFor": 0,
-            "halfAgainst": 1,
-            "firstGoal": "against",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 560597,
-            "kickoff": "2026-10-12T19:00:00Z",
-            "competition": "PL",
-            "venue": "away",
-            "opponent": "COV",
-            "opponentName": "Coventry City",
-            "opponentLogo": "https://crests.football-data.org/1076.png",
-            "goalsFor": 1,
-            "goalsAgainst": 4,
             "halfFor": 0,
             "halfAgainst": 1,
             "firstGoal": "against",
@@ -45176,6 +45296,21 @@
         },
         "matches": [
           {
+            "fixtureId": 562016,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "ELC",
+            "venue": "home",
+            "opponent": "CHA",
+            "opponentName": "Charlton",
+            "opponentLogo": "https://crests.football-data.org/348.png",
+            "goalsFor": 1,
+            "goalsAgainst": 1,
+            "halfFor": 1,
+            "halfAgainst": 1,
+            "firstGoal": null,
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 562011,
             "kickoff": "2026-12-12T15:00:00Z",
             "competition": "ELC",
@@ -45308,21 +45443,6 @@
             "halfFor": 3,
             "halfAgainst": 0,
             "firstGoal": "for",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 561871,
-            "kickoff": "2026-10-13T18:45:00Z",
-            "competition": "ELC",
-            "venue": "home",
-            "opponent": "SWA",
-            "opponentName": "Swansea",
-            "opponentLogo": "https://crests.football-data.org/72.png",
-            "goalsFor": 0,
-            "goalsAgainst": 1,
-            "halfFor": 0,
-            "halfAgainst": 0,
-            "firstGoal": "against",
             "firstGoalMinute": null
           }
         ]
@@ -45678,6 +45798,21 @@
         },
         "matches": [
           {
+            "fixtureId": 562023,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "ELC",
+            "venue": "away",
+            "opponent": "SWA",
+            "opponentName": "Swansea",
+            "opponentLogo": "https://crests.football-data.org/72.png",
+            "goalsFor": 1,
+            "goalsAgainst": 1,
+            "halfFor": 0,
+            "halfAgainst": 1,
+            "firstGoal": "against",
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 562003,
             "kickoff": "2026-12-12T12:30:00Z",
             "competition": "ELC",
@@ -45810,21 +45945,6 @@
             "halfFor": 0,
             "halfAgainst": 1,
             "firstGoal": "against",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 541248,
-            "kickoff": "2026-04-25T14:00:00Z",
-            "competition": "ELC",
-            "venue": "away",
-            "opponent": "SHE",
-            "opponentName": "Sheffield Utd",
-            "opponentLogo": "https://crests.football-data.org/356.png",
-            "goalsFor": 3,
-            "goalsAgainst": 2,
-            "halfFor": 2,
-            "halfAgainst": 0,
-            "firstGoal": "for",
             "firstGoalMinute": null
           }
         ]
@@ -46068,6 +46188,21 @@
         },
         "matches": [
           {
+            "fixtureId": 562014,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "ELC",
+            "venue": "away",
+            "opponent": "BRI",
+            "opponentName": "Bristol City",
+            "opponentLogo": "https://crests.football-data.org/387.png",
+            "goalsFor": 4,
+            "goalsAgainst": 1,
+            "halfFor": 1,
+            "halfAgainst": 1,
+            "firstGoal": null,
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 562012,
             "kickoff": "2026-12-12T15:00:00Z",
             "competition": "ELC",
@@ -46201,21 +46336,6 @@
             "halfAgainst": 2,
             "firstGoal": "against",
             "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 500965,
-            "kickoff": "2025-05-03T11:30:00Z",
-            "competition": "ELC",
-            "venue": "away",
-            "opponent": "NOR",
-            "opponentName": "Norwich",
-            "opponentLogo": "https://crests.football-data.org/68.png",
-            "goalsFor": 2,
-            "goalsAgainst": 4,
-            "halfFor": 0,
-            "halfAgainst": 3,
-            "firstGoal": "against",
-            "firstGoalMinute": null
           }
         ]
       },
@@ -46249,6 +46369,21 @@
           "logo": "https://crests.football-data.org/346.png"
         },
         "matches": [
+          {
+            "fixtureId": 562024,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "ELC",
+            "venue": "home",
+            "opponent": "BOL",
+            "opponentName": "Bolton",
+            "opponentLogo": "https://crests.football-data.org/60.png",
+            "goalsFor": 3,
+            "goalsAgainst": 2,
+            "halfFor": 3,
+            "halfAgainst": 1,
+            "firstGoal": "for",
+            "firstGoalMinute": null
+          },
           {
             "fixtureId": 562004,
             "kickoff": "2026-12-12T12:30:00Z",
@@ -46382,21 +46517,6 @@
             "halfFor": 2,
             "halfAgainst": 0,
             "firstGoal": "for",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 541262,
-            "kickoff": "2026-05-02T11:30:00Z",
-            "competition": "ELC",
-            "venue": "home",
-            "opponent": "COV",
-            "opponentName": "Coventry City",
-            "opponentLogo": "https://crests.football-data.org/1076.png",
-            "goalsFor": 0,
-            "goalsAgainst": 4,
-            "halfFor": 0,
-            "halfAgainst": 2,
-            "firstGoal": "against",
             "firstGoalMinute": null
           }
         ]
@@ -47030,6 +47150,21 @@
         },
         "matches": [
           {
+            "fixtureId": 562022,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "ELC",
+            "venue": "home",
+            "opponent": "WHU",
+            "opponentName": "West Ham",
+            "opponentLogo": "https://crests.football-data.org/563.png",
+            "goalsFor": 0,
+            "goalsAgainst": 2,
+            "halfFor": 0,
+            "halfAgainst": 1,
+            "firstGoal": "against",
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 562009,
             "kickoff": "2026-12-12T15:00:00Z",
             "competition": "ELC",
@@ -47162,21 +47297,6 @@
             "halfFor": 1,
             "halfAgainst": 0,
             "firstGoal": "for",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 561803,
-            "kickoff": "2026-09-01T19:00:00Z",
-            "competition": "ELC",
-            "venue": "home",
-            "opponent": "SOU",
-            "opponentName": "Southampton",
-            "opponentLogo": "https://crests.football-data.org/340.png",
-            "goalsFor": 1,
-            "goalsAgainst": 1,
-            "halfFor": 0,
-            "halfAgainst": 1,
-            "firstGoal": "against",
             "firstGoalMinute": null
           }
         ]
@@ -47396,21 +47516,6 @@
         },
         "matches": [
           {
-            "fixtureId": 562021,
-            "kickoff": "2026-12-18T20:00:00Z",
-            "competition": "ELC",
-            "venue": "home",
-            "opponent": "SHE",
-            "opponentName": "Sheffield Utd",
-            "opponentLogo": "https://crests.football-data.org/356.png",
-            "goalsFor": 2,
-            "goalsAgainst": 0,
-            "halfFor": 1,
-            "halfAgainst": 0,
-            "firstGoal": "for",
-            "firstGoalMinute": null
-          },
-          {
             "fixtureId": 562005,
             "kickoff": "2026-12-12T12:30:00Z",
             "competition": "ELC",
@@ -47542,6 +47647,21 @@
             "goalsAgainst": 1,
             "halfFor": 1,
             "halfAgainst": 1,
+            "firstGoal": null,
+            "firstGoalMinute": null
+          },
+          {
+            "fixtureId": 541251,
+            "kickoff": "2026-04-25T11:30:00Z",
+            "competition": "ELC",
+            "venue": "home",
+            "opponent": "IPS",
+            "opponentName": "Ipswich Town",
+            "opponentLogo": "https://crests.football-data.org/349.png",
+            "goalsFor": 0,
+            "goalsAgainst": 0,
+            "halfFor": 0,
+            "halfAgainst": 0,
             "firstGoal": null,
             "firstGoalMinute": null
           }
@@ -48113,6 +48233,21 @@
         },
         "matches": [
           {
+            "fixtureId": 562023,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "ELC",
+            "venue": "home",
+            "opponent": "PNE",
+            "opponentName": "Preston NE",
+            "opponentLogo": "https://crests.football-data.org/1081.png",
+            "goalsFor": 1,
+            "goalsAgainst": 1,
+            "halfFor": 1,
+            "halfAgainst": 0,
+            "firstGoal": "for",
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 562001,
             "kickoff": "2026-12-12T15:00:00Z",
             "competition": "ELC",
@@ -48246,21 +48381,6 @@
             "halfAgainst": 0,
             "firstGoal": "for",
             "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 561860,
-            "kickoff": "2026-10-10T11:30:00Z",
-            "competition": "ELC",
-            "venue": "home",
-            "opponent": "NOR",
-            "opponentName": "Norwich",
-            "opponentLogo": "https://crests.football-data.org/68.png",
-            "goalsFor": 2,
-            "goalsAgainst": 1,
-            "halfFor": 0,
-            "halfAgainst": 1,
-            "firstGoal": "against",
-            "firstGoalMinute": null
           }
         ]
       },
@@ -48272,6 +48392,21 @@
           "logo": "https://crests.football-data.org/348.png"
         },
         "matches": [
+          {
+            "fixtureId": 562016,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "ELC",
+            "venue": "away",
+            "opponent": "MIL",
+            "opponentName": "Millwall",
+            "opponentLogo": "https://crests.football-data.org/384.png",
+            "goalsFor": 1,
+            "goalsAgainst": 1,
+            "halfFor": 1,
+            "halfAgainst": 1,
+            "firstGoal": null,
+            "firstGoalMinute": null
+          },
           {
             "fixtureId": 562001,
             "kickoff": "2026-12-12T15:00:00Z",
@@ -48405,21 +48540,6 @@
             "halfFor": 0,
             "halfAgainst": 2,
             "firstGoal": "against",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 541261,
-            "kickoff": "2026-05-02T11:30:00Z",
-            "competition": "ELC",
-            "venue": "away",
-            "opponent": "SWA",
-            "opponentName": "Swansea",
-            "opponentLogo": "https://crests.football-data.org/72.png",
-            "goalsFor": 1,
-            "goalsAgainst": 3,
-            "halfFor": 0,
-            "halfAgainst": 0,
-            "firstGoal": null,
             "firstGoalMinute": null
           }
         ]
@@ -48639,6 +48759,21 @@
         },
         "matches": [
           {
+            "fixtureId": 562024,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "ELC",
+            "venue": "away",
+            "opponent": "WAT",
+            "opponentName": "Watford",
+            "opponentLogo": "https://crests.football-data.org/346.png",
+            "goalsFor": 2,
+            "goalsAgainst": 3,
+            "halfFor": 1,
+            "halfAgainst": 3,
+            "firstGoal": "against",
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 562006,
             "kickoff": "2026-12-11T20:00:00Z",
             "competition": "ELC",
@@ -48806,6 +48941,21 @@
         },
         "matches": [
           {
+            "fixtureId": 562014,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "ELC",
+            "venue": "home",
+            "opponent": "CAR",
+            "opponentName": "Cardiff",
+            "opponentLogo": "https://crests.football-data.org/715.png",
+            "goalsFor": 1,
+            "goalsAgainst": 4,
+            "halfFor": 1,
+            "halfAgainst": 1,
+            "firstGoal": null,
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 562002,
             "kickoff": "2026-12-12T15:00:00Z",
             "competition": "ELC",
@@ -48939,21 +49089,6 @@
             "halfAgainst": 1,
             "firstGoal": null,
             "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 541253,
-            "kickoff": "2026-05-02T11:30:00Z",
-            "competition": "ELC",
-            "venue": "home",
-            "opponent": "STK",
-            "opponentName": "Stoke",
-            "opponentLogo": "https://crests.football-data.org/70.png",
-            "goalsFor": 2,
-            "goalsAgainst": 0,
-            "halfFor": 1,
-            "halfAgainst": 0,
-            "firstGoal": "for",
-            "firstGoalMinute": null
           }
         ]
       },
@@ -48965,6 +49100,21 @@
           "logo": "https://crests.football-data.org/563.png"
         },
         "matches": [
+          {
+            "fixtureId": 562022,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "ELC",
+            "venue": "away",
+            "opponent": "BIR",
+            "opponentName": "Birmingham",
+            "opponentLogo": "https://crests.football-data.org/332.png",
+            "goalsFor": 2,
+            "goalsAgainst": 0,
+            "halfFor": 1,
+            "halfAgainst": 0,
+            "firstGoal": "for",
+            "firstGoalMinute": null
+          },
           {
             "fixtureId": 562002,
             "kickoff": "2026-12-12T15:00:00Z",
@@ -49098,21 +49248,6 @@
             "halfFor": 1,
             "halfAgainst": 1,
             "firstGoal": null,
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 538153,
-            "kickoff": "2026-05-17T16:30:00Z",
-            "competition": "PL",
-            "venue": "away",
-            "opponent": "NEW",
-            "opponentName": "Newcastle",
-            "opponentLogo": "https://crests.football-data.org/67.png",
-            "goalsFor": 1,
-            "goalsAgainst": 3,
-            "halfFor": 0,
-            "halfAgainst": 2,
-            "firstGoal": "against",
             "firstGoalMinute": null
           }
         ]
@@ -49308,21 +49443,6 @@
         },
         "matches": [
           {
-            "fixtureId": 562021,
-            "kickoff": "2026-12-18T20:00:00Z",
-            "competition": "ELC",
-            "venue": "away",
-            "opponent": "WBA",
-            "opponentName": "West Brom",
-            "opponentLogo": "https://crests.football-data.org/74.png",
-            "goalsFor": 0,
-            "goalsAgainst": 2,
-            "halfFor": 0,
-            "halfAgainst": 1,
-            "firstGoal": "against",
-            "firstGoalMinute": null
-          },
-          {
             "fixtureId": 562010,
             "kickoff": "2026-12-12T15:00:00Z",
             "competition": "ELC",
@@ -49455,6 +49575,21 @@
             "halfFor": 1,
             "halfAgainst": 0,
             "firstGoal": "for",
+            "firstGoalMinute": null
+          },
+          {
+            "fixtureId": 541254,
+            "kickoff": "2026-05-02T11:30:00Z",
+            "competition": "ELC",
+            "venue": "away",
+            "opponent": "DER",
+            "opponentName": "Derby County",
+            "opponentLogo": "https://crests.football-data.org/342.png",
+            "goalsFor": 2,
+            "goalsAgainst": 1,
+            "halfFor": 0,
+            "halfAgainst": 1,
+            "firstGoal": "against",
             "firstGoalMinute": null
           }
         ]
@@ -51734,6 +51869,21 @@
         },
         "matches": [
           {
+            "fixtureId": 560695,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "PL",
+            "venue": "home",
+            "opponent": "NEW",
+            "opponentName": "Newcastle",
+            "opponentLogo": "https://crests.football-data.org/67.png",
+            "goalsFor": 1,
+            "goalsAgainst": 4,
+            "halfFor": 1,
+            "halfAgainst": 1,
+            "firstGoal": null,
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 560691,
             "kickoff": "2026-12-12T15:00:00Z",
             "competition": "PL",
@@ -51851,21 +52001,6 @@
             "halfFor": 0,
             "halfAgainst": 1,
             "firstGoal": "against",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 560611,
-            "kickoff": "2026-10-17T14:00:00Z",
-            "competition": "PL",
-            "venue": "home",
-            "opponent": "LIV",
-            "opponentName": "Liverpool",
-            "opponentLogo": "https://crests.football-data.org/64.png",
-            "goalsFor": 1,
-            "goalsAgainst": 2,
-            "halfFor": 1,
-            "halfAgainst": 0,
-            "firstGoal": "for",
             "firstGoalMinute": null
           },
           {
@@ -58407,6 +58542,21 @@
         },
         "matches": [
           {
+            "fixtureId": 564797,
+            "kickoff": "2026-12-19T13:00:00Z",
+            "competition": "PD",
+            "venue": "home",
+            "opponent": "SAN",
+            "opponentName": "Santander",
+            "opponentLogo": "https://crests.football-data.org/5335.png",
+            "goalsFor": 4,
+            "goalsAgainst": 0,
+            "halfFor": 2,
+            "halfAgainst": 0,
+            "firstGoal": "for",
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 564783,
             "kickoff": "2026-12-11T20:00:00Z",
             "competition": "PD",
@@ -58539,21 +58689,6 @@
             "halfFor": 1,
             "halfAgainst": 0,
             "firstGoal": "for",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 564690,
-            "kickoff": "2026-09-19T19:00:00Z",
-            "competition": "PD",
-            "venue": "home",
-            "opponent": "FCB",
-            "opponentName": "Barça",
-            "opponentLogo": "https://crests.football-data.org/81.png",
-            "goalsFor": 1,
-            "goalsAgainst": 3,
-            "halfFor": 1,
-            "halfAgainst": 1,
-            "firstGoal": null,
             "firstGoalMinute": null
           }
         ]
@@ -58785,6 +58920,21 @@
         },
         "matches": [
           {
+            "fixtureId": 560695,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "PL",
+            "venue": "away",
+            "opponent": "BRE",
+            "opponentName": "Brentford",
+            "opponentLogo": "https://crests.football-data.org/402.png",
+            "goalsFor": 4,
+            "goalsAgainst": 1,
+            "halfFor": 1,
+            "halfAgainst": 1,
+            "firstGoal": null,
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 560686,
             "kickoff": "2026-12-12T15:00:00Z",
             "competition": "PL",
@@ -58914,21 +59064,6 @@
             "opponentLogo": "https://crests.football-data.org/58.png",
             "goalsFor": 0,
             "goalsAgainst": 1,
-            "halfFor": 0,
-            "halfAgainst": 1,
-            "firstGoal": "against",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 560597,
-            "kickoff": "2026-10-12T19:00:00Z",
-            "competition": "PL",
-            "venue": "away",
-            "opponent": "COV",
-            "opponentName": "Coventry City",
-            "opponentLogo": "https://crests.football-data.org/1076.png",
-            "goalsFor": 1,
-            "goalsAgainst": 4,
             "halfFor": 0,
             "halfAgainst": 1,
             "firstGoal": "against",
@@ -62283,6 +62418,21 @@
         },
         "matches": [
           {
+            "fixtureId": 564797,
+            "kickoff": "2026-12-19T13:00:00Z",
+            "competition": "PD",
+            "venue": "away",
+            "opponent": "SEV",
+            "opponentName": "Sevilla FC",
+            "opponentLogo": "https://crests.football-data.org/559.png",
+            "goalsFor": 0,
+            "goalsAgainst": 4,
+            "halfFor": 0,
+            "halfAgainst": 2,
+            "firstGoal": "against",
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 564785,
             "kickoff": "2026-12-12T20:00:00Z",
             "competition": "PD",
@@ -62415,21 +62565,6 @@
             "halfFor": 1,
             "halfAgainst": 1,
             "firstGoal": null,
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 564694,
-            "kickoff": "2026-09-19T16:30:00Z",
-            "competition": "PD",
-            "venue": "away",
-            "opponent": "CEL",
-            "opponentName": "Celta",
-            "opponentLogo": "https://crests.football-data.org/558.png",
-            "goalsFor": 0,
-            "goalsAgainst": 5,
-            "halfFor": 0,
-            "halfAgainst": 2,
-            "firstGoal": "against",
             "firstGoalMinute": null
           }
         ]
@@ -65979,6 +66114,21 @@
         },
         "matches": [
           {
+            "fixtureId": 560695,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "PL",
+            "venue": "home",
+            "opponent": "NEW",
+            "opponentName": "Newcastle",
+            "opponentLogo": "https://crests.football-data.org/67.png",
+            "goalsFor": 1,
+            "goalsAgainst": 4,
+            "halfFor": 1,
+            "halfAgainst": 1,
+            "firstGoal": null,
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 560691,
             "kickoff": "2026-12-12T15:00:00Z",
             "competition": "PL",
@@ -66096,21 +66246,6 @@
             "halfFor": 0,
             "halfAgainst": 1,
             "firstGoal": "against",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 560611,
-            "kickoff": "2026-10-17T14:00:00Z",
-            "competition": "PL",
-            "venue": "home",
-            "opponent": "LIV",
-            "opponentName": "Liverpool",
-            "opponentLogo": "https://crests.football-data.org/64.png",
-            "goalsFor": 1,
-            "goalsAgainst": 2,
-            "halfFor": 1,
-            "halfAgainst": 0,
-            "firstGoal": "for",
             "firstGoalMinute": null
           },
           {
@@ -72320,6 +72455,21 @@
         },
         "matches": [
           {
+            "fixtureId": 560695,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "PL",
+            "venue": "away",
+            "opponent": "BRE",
+            "opponentName": "Brentford",
+            "opponentLogo": "https://crests.football-data.org/402.png",
+            "goalsFor": 4,
+            "goalsAgainst": 1,
+            "halfFor": 1,
+            "halfAgainst": 1,
+            "firstGoal": null,
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 560686,
             "kickoff": "2026-12-12T15:00:00Z",
             "competition": "PL",
@@ -72449,21 +72599,6 @@
             "opponentLogo": "https://crests.football-data.org/58.png",
             "goalsFor": 0,
             "goalsAgainst": 1,
-            "halfFor": 0,
-            "halfAgainst": 1,
-            "firstGoal": "against",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 560597,
-            "kickoff": "2026-10-12T19:00:00Z",
-            "competition": "PL",
-            "venue": "away",
-            "opponent": "COV",
-            "opponentName": "Coventry City",
-            "opponentLogo": "https://crests.football-data.org/1076.png",
-            "goalsFor": 1,
-            "goalsAgainst": 4,
             "halfFor": 0,
             "halfAgainst": 1,
             "firstGoal": "against",
@@ -73832,6 +73967,21 @@
         },
         "matches": [
           {
+            "fixtureId": 564797,
+            "kickoff": "2026-12-19T13:00:00Z",
+            "competition": "PD",
+            "venue": "away",
+            "opponent": "SEV",
+            "opponentName": "Sevilla FC",
+            "opponentLogo": "https://crests.football-data.org/559.png",
+            "goalsFor": 0,
+            "goalsAgainst": 4,
+            "halfFor": 0,
+            "halfAgainst": 2,
+            "firstGoal": "against",
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 564785,
             "kickoff": "2026-12-12T20:00:00Z",
             "competition": "PD",
@@ -73964,21 +74114,6 @@
             "halfFor": 1,
             "halfAgainst": 1,
             "firstGoal": null,
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 564694,
-            "kickoff": "2026-09-19T16:30:00Z",
-            "competition": "PD",
-            "venue": "away",
-            "opponent": "CEL",
-            "opponentName": "Celta",
-            "opponentLogo": "https://crests.football-data.org/558.png",
-            "goalsFor": 0,
-            "goalsAgainst": 5,
-            "halfFor": 0,
-            "halfAgainst": 2,
-            "firstGoal": "against",
             "firstGoalMinute": null
           }
         ]
@@ -77611,6 +77746,21 @@
         },
         "matches": [
           {
+            "fixtureId": 565894,
+            "kickoff": "2026-12-18T19:30:00Z",
+            "competition": "BL1",
+            "venue": "home",
+            "opponent": "SVW",
+            "opponentName": "Bremen",
+            "opponentLogo": "https://crests.football-data.org/12.png",
+            "goalsFor": 2,
+            "goalsAgainst": 0,
+            "halfFor": 1,
+            "halfAgainst": 0,
+            "firstGoal": "for",
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 565891,
             "kickoff": "2026-12-13T16:30:00Z",
             "competition": "BL1",
@@ -77743,21 +77893,6 @@
             "halfFor": 1,
             "halfAgainst": 0,
             "firstGoal": "for",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 575372,
-            "kickoff": "2026-10-21T19:00:00Z",
-            "competition": "CL",
-            "venue": "home",
-            "opponent": "ARS",
-            "opponentName": "Arsenal",
-            "opponentLogo": "https://crests.football-data.org/57.png",
-            "goalsFor": 2,
-            "goalsAgainst": 2,
-            "halfFor": 1,
-            "halfAgainst": 1,
-            "firstGoal": null,
             "firstGoalMinute": null
           }
         ]
@@ -83732,6 +83867,21 @@
         },
         "matches": [
           {
+            "fixtureId": 565894,
+            "kickoff": "2026-12-18T19:30:00Z",
+            "competition": "BL1",
+            "venue": "away",
+            "opponent": "FCB",
+            "opponentName": "Bayern",
+            "opponentLogo": "https://crests.football-data.org/5.png",
+            "goalsFor": 0,
+            "goalsAgainst": 2,
+            "halfFor": 0,
+            "halfAgainst": 1,
+            "firstGoal": "against",
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 565885,
             "kickoff": "2026-12-13T18:30:00Z",
             "competition": "BL1",
@@ -83864,21 +84014,6 @@
             "halfFor": 0,
             "halfAgainst": 0,
             "firstGoal": null,
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 565798,
-            "kickoff": "2026-09-12T16:30:00Z",
-            "competition": "BL1",
-            "venue": "away",
-            "opponent": "KOE",
-            "opponentName": "1. FC Köln",
-            "opponentLogo": "https://crests.football-data.org/1.png",
-            "goalsFor": 1,
-            "goalsAgainst": 1,
-            "halfFor": 0,
-            "halfAgainst": 1,
-            "firstGoal": "against",
             "firstGoalMinute": null
           }
         ]
@@ -88939,6 +89074,21 @@
         },
         "matches": [
           {
+            "fixtureId": 564797,
+            "kickoff": "2026-12-19T13:00:00Z",
+            "competition": "PD",
+            "venue": "home",
+            "opponent": "SAN",
+            "opponentName": "Santander",
+            "opponentLogo": "https://crests.football-data.org/5335.png",
+            "goalsFor": 4,
+            "goalsAgainst": 0,
+            "halfFor": 2,
+            "halfAgainst": 0,
+            "firstGoal": "for",
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 564783,
             "kickoff": "2026-12-11T20:00:00Z",
             "competition": "PD",
@@ -89071,21 +89221,6 @@
             "halfFor": 1,
             "halfAgainst": 0,
             "firstGoal": "for",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 564690,
-            "kickoff": "2026-09-19T19:00:00Z",
-            "competition": "PD",
-            "venue": "home",
-            "opponent": "FCB",
-            "opponentName": "Barça",
-            "opponentLogo": "https://crests.football-data.org/81.png",
-            "goalsFor": 1,
-            "goalsAgainst": 3,
-            "halfFor": 1,
-            "halfAgainst": 1,
-            "firstGoal": null,
             "firstGoalMinute": null
           }
         ]
@@ -91817,6 +91952,21 @@
         },
         "matches": [
           {
+            "fixtureId": 565894,
+            "kickoff": "2026-12-18T19:30:00Z",
+            "competition": "BL1",
+            "venue": "home",
+            "opponent": "SVW",
+            "opponentName": "Bremen",
+            "opponentLogo": "https://crests.football-data.org/12.png",
+            "goalsFor": 2,
+            "goalsAgainst": 0,
+            "halfFor": 1,
+            "halfAgainst": 0,
+            "firstGoal": "for",
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 565891,
             "kickoff": "2026-12-13T16:30:00Z",
             "competition": "BL1",
@@ -91949,21 +92099,6 @@
             "halfFor": 1,
             "halfAgainst": 0,
             "firstGoal": "for",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 575372,
-            "kickoff": "2026-10-21T19:00:00Z",
-            "competition": "CL",
-            "venue": "home",
-            "opponent": "ARS",
-            "opponentName": "Arsenal",
-            "opponentLogo": "https://crests.football-data.org/57.png",
-            "goalsFor": 2,
-            "goalsAgainst": 2,
-            "halfFor": 1,
-            "halfAgainst": 1,
-            "firstGoal": null,
             "firstGoalMinute": null
           }
         ]
@@ -92379,6 +92514,21 @@
         },
         "matches": [
           {
+            "fixtureId": 565894,
+            "kickoff": "2026-12-18T19:30:00Z",
+            "competition": "BL1",
+            "venue": "away",
+            "opponent": "FCB",
+            "opponentName": "Bayern",
+            "opponentLogo": "https://crests.football-data.org/5.png",
+            "goalsFor": 0,
+            "goalsAgainst": 2,
+            "halfFor": 0,
+            "halfAgainst": 1,
+            "firstGoal": "against",
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 565885,
             "kickoff": "2026-12-13T18:30:00Z",
             "competition": "BL1",
@@ -92511,21 +92661,6 @@
             "halfFor": 0,
             "halfAgainst": 0,
             "firstGoal": null,
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 565798,
-            "kickoff": "2026-09-12T16:30:00Z",
-            "competition": "BL1",
-            "venue": "away",
-            "opponent": "KOE",
-            "opponentName": "1. FC Köln",
-            "opponentLogo": "https://crests.football-data.org/1.png",
-            "goalsFor": 1,
-            "goalsAgainst": 1,
-            "halfFor": 0,
-            "halfAgainst": 1,
-            "firstGoal": "against",
             "firstGoalMinute": null
           }
         ]
@@ -94084,6 +94219,21 @@
         },
         "matches": [
           {
+            "fixtureId": 562022,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "ELC",
+            "venue": "away",
+            "opponent": "BIR",
+            "opponentName": "Birmingham",
+            "opponentLogo": "https://crests.football-data.org/332.png",
+            "goalsFor": 2,
+            "goalsAgainst": 0,
+            "halfFor": 1,
+            "halfAgainst": 0,
+            "firstGoal": "for",
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 562002,
             "kickoff": "2026-12-12T15:00:00Z",
             "competition": "ELC",
@@ -94217,21 +94367,6 @@
             "halfAgainst": 1,
             "firstGoal": null,
             "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 538153,
-            "kickoff": "2026-05-17T16:30:00Z",
-            "competition": "PL",
-            "venue": "away",
-            "opponent": "NEW",
-            "opponentName": "Newcastle",
-            "opponentLogo": "https://crests.football-data.org/67.png",
-            "goalsFor": 1,
-            "goalsAgainst": 3,
-            "halfFor": 0,
-            "halfAgainst": 2,
-            "firstGoal": "against",
-            "firstGoalMinute": null
           }
         ]
       },
@@ -94243,6 +94378,21 @@
           "logo": "https://crests.football-data.org/72.png"
         },
         "matches": [
+          {
+            "fixtureId": 562023,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "ELC",
+            "venue": "home",
+            "opponent": "PNE",
+            "opponentName": "Preston NE",
+            "opponentLogo": "https://crests.football-data.org/1081.png",
+            "goalsFor": 1,
+            "goalsAgainst": 1,
+            "halfFor": 1,
+            "halfAgainst": 0,
+            "firstGoal": "for",
+            "firstGoalMinute": null
+          },
           {
             "fixtureId": 562001,
             "kickoff": "2026-12-12T15:00:00Z",
@@ -94376,21 +94526,6 @@
             "halfFor": 3,
             "halfAgainst": 0,
             "firstGoal": "for",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 561860,
-            "kickoff": "2026-10-10T11:30:00Z",
-            "competition": "ELC",
-            "venue": "home",
-            "opponent": "NOR",
-            "opponentName": "Norwich",
-            "opponentLogo": "https://crests.football-data.org/68.png",
-            "goalsFor": 2,
-            "goalsAgainst": 1,
-            "halfFor": 0,
-            "halfAgainst": 1,
-            "firstGoal": "against",
             "firstGoalMinute": null
           }
         ]
@@ -96403,6 +96538,21 @@
         },
         "matches": [
           {
+            "fixtureId": 562022,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "ELC",
+            "venue": "home",
+            "opponent": "WHU",
+            "opponentName": "West Ham",
+            "opponentLogo": "https://crests.football-data.org/563.png",
+            "goalsFor": 0,
+            "goalsAgainst": 2,
+            "halfFor": 0,
+            "halfAgainst": 1,
+            "firstGoal": "against",
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 562009,
             "kickoff": "2026-12-12T15:00:00Z",
             "competition": "ELC",
@@ -96535,21 +96685,6 @@
             "halfFor": 1,
             "halfAgainst": 0,
             "firstGoal": "for",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 561803,
-            "kickoff": "2026-09-01T19:00:00Z",
-            "competition": "ELC",
-            "venue": "home",
-            "opponent": "SOU",
-            "opponentName": "Southampton",
-            "opponentLogo": "https://crests.football-data.org/340.png",
-            "goalsFor": 1,
-            "goalsAgainst": 1,
-            "halfFor": 0,
-            "halfAgainst": 1,
-            "firstGoal": "against",
             "firstGoalMinute": null
           }
         ]
@@ -100292,6 +100427,21 @@
         },
         "matches": [
           {
+            "fixtureId": 560695,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "PL",
+            "venue": "away",
+            "opponent": "BRE",
+            "opponentName": "Brentford",
+            "opponentLogo": "https://crests.football-data.org/402.png",
+            "goalsFor": 4,
+            "goalsAgainst": 1,
+            "halfFor": 1,
+            "halfAgainst": 1,
+            "firstGoal": null,
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 560686,
             "kickoff": "2026-12-12T15:00:00Z",
             "competition": "PL",
@@ -100421,21 +100571,6 @@
             "opponentLogo": "https://crests.football-data.org/58.png",
             "goalsFor": 0,
             "goalsAgainst": 1,
-            "halfFor": 0,
-            "halfAgainst": 1,
-            "firstGoal": "against",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 560597,
-            "kickoff": "2026-10-12T19:00:00Z",
-            "competition": "PL",
-            "venue": "away",
-            "opponent": "COV",
-            "opponentName": "Coventry City",
-            "opponentLogo": "https://crests.football-data.org/1076.png",
-            "goalsFor": 1,
-            "goalsAgainst": 4,
             "halfFor": 0,
             "halfAgainst": 1,
             "firstGoal": "against",
@@ -100682,6 +100817,21 @@
         },
         "matches": [
           {
+            "fixtureId": 562023,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "ELC",
+            "venue": "away",
+            "opponent": "SWA",
+            "opponentName": "Swansea",
+            "opponentLogo": "https://crests.football-data.org/72.png",
+            "goalsFor": 1,
+            "goalsAgainst": 1,
+            "halfFor": 0,
+            "halfAgainst": 1,
+            "firstGoal": "against",
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 562003,
             "kickoff": "2026-12-12T12:30:00Z",
             "competition": "ELC",
@@ -100814,21 +100964,6 @@
             "halfFor": 0,
             "halfAgainst": 1,
             "firstGoal": "against",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 541248,
-            "kickoff": "2026-04-25T14:00:00Z",
-            "competition": "ELC",
-            "venue": "away",
-            "opponent": "SHE",
-            "opponentName": "Sheffield Utd",
-            "opponentLogo": "https://crests.football-data.org/356.png",
-            "goalsFor": 3,
-            "goalsAgainst": 2,
-            "halfFor": 2,
-            "halfAgainst": 0,
-            "firstGoal": "for",
             "firstGoalMinute": null
           }
         ]
@@ -101036,6 +101171,21 @@
         },
         "matches": [
           {
+            "fixtureId": 562014,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "ELC",
+            "venue": "away",
+            "opponent": "BRI",
+            "opponentName": "Bristol City",
+            "opponentLogo": "https://crests.football-data.org/387.png",
+            "goalsFor": 4,
+            "goalsAgainst": 1,
+            "halfFor": 1,
+            "halfAgainst": 1,
+            "firstGoal": null,
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 562012,
             "kickoff": "2026-12-12T15:00:00Z",
             "competition": "ELC",
@@ -101167,21 +101317,6 @@
             "goalsAgainst": 3,
             "halfFor": 0,
             "halfAgainst": 2,
-            "firstGoal": "against",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 500965,
-            "kickoff": "2025-05-03T11:30:00Z",
-            "competition": "ELC",
-            "venue": "away",
-            "opponent": "NOR",
-            "opponentName": "Norwich",
-            "opponentLogo": "https://crests.football-data.org/68.png",
-            "goalsFor": 2,
-            "goalsAgainst": 4,
-            "halfFor": 0,
-            "halfAgainst": 3,
             "firstGoal": "against",
             "firstGoalMinute": null
           }
@@ -101535,6 +101670,21 @@
         },
         "matches": [
           {
+            "fixtureId": 562016,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "ELC",
+            "venue": "home",
+            "opponent": "CHA",
+            "opponentName": "Charlton",
+            "opponentLogo": "https://crests.football-data.org/348.png",
+            "goalsFor": 1,
+            "goalsAgainst": 1,
+            "halfFor": 1,
+            "halfAgainst": 1,
+            "firstGoal": null,
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 562011,
             "kickoff": "2026-12-12T15:00:00Z",
             "competition": "ELC",
@@ -101667,21 +101817,6 @@
             "halfFor": 3,
             "halfAgainst": 0,
             "firstGoal": "for",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 561871,
-            "kickoff": "2026-10-13T18:45:00Z",
-            "competition": "ELC",
-            "venue": "home",
-            "opponent": "SWA",
-            "opponentName": "Swansea",
-            "opponentLogo": "https://crests.football-data.org/72.png",
-            "goalsFor": 0,
-            "goalsAgainst": 1,
-            "halfFor": 0,
-            "halfAgainst": 0,
-            "firstGoal": "against",
             "firstGoalMinute": null
           }
         ]
@@ -102082,21 +102217,6 @@
         },
         "matches": [
           {
-            "fixtureId": 562021,
-            "kickoff": "2026-12-18T20:00:00Z",
-            "competition": "ELC",
-            "venue": "away",
-            "opponent": "WBA",
-            "opponentName": "West Brom",
-            "opponentLogo": "https://crests.football-data.org/74.png",
-            "goalsFor": 0,
-            "goalsAgainst": 2,
-            "halfFor": 0,
-            "halfAgainst": 1,
-            "firstGoal": "against",
-            "firstGoalMinute": null
-          },
-          {
             "fixtureId": 562010,
             "kickoff": "2026-12-12T15:00:00Z",
             "competition": "ELC",
@@ -102230,6 +102350,21 @@
             "halfAgainst": 0,
             "firstGoal": "for",
             "firstGoalMinute": null
+          },
+          {
+            "fixtureId": 541254,
+            "kickoff": "2026-05-02T11:30:00Z",
+            "competition": "ELC",
+            "venue": "away",
+            "opponent": "DER",
+            "opponentName": "Derby County",
+            "opponentLogo": "https://crests.football-data.org/342.png",
+            "goalsFor": 2,
+            "goalsAgainst": 1,
+            "halfFor": 0,
+            "halfAgainst": 1,
+            "firstGoal": "against",
+            "firstGoalMinute": null
           }
         ]
       },
@@ -102241,6 +102376,21 @@
           "logo": "https://crests.football-data.org/387.png"
         },
         "matches": [
+          {
+            "fixtureId": 562014,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "ELC",
+            "venue": "home",
+            "opponent": "CAR",
+            "opponentName": "Cardiff",
+            "opponentLogo": "https://crests.football-data.org/715.png",
+            "goalsFor": 1,
+            "goalsAgainst": 4,
+            "halfFor": 1,
+            "halfAgainst": 1,
+            "firstGoal": null,
+            "firstGoalMinute": null
+          },
           {
             "fixtureId": 562002,
             "kickoff": "2026-12-12T15:00:00Z",
@@ -102375,21 +102525,6 @@
             "halfAgainst": 1,
             "firstGoal": null,
             "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 541253,
-            "kickoff": "2026-05-02T11:30:00Z",
-            "competition": "ELC",
-            "venue": "home",
-            "opponent": "STK",
-            "opponentName": "Stoke",
-            "opponentLogo": "https://crests.football-data.org/70.png",
-            "goalsFor": 2,
-            "goalsAgainst": 0,
-            "halfFor": 1,
-            "halfAgainst": 0,
-            "firstGoal": "for",
-            "firstGoalMinute": null
           }
         ]
       },
@@ -102483,6 +102618,21 @@
           "logo": "https://crests.football-data.org/60.png"
         },
         "matches": [
+          {
+            "fixtureId": 562024,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "ELC",
+            "venue": "away",
+            "opponent": "WAT",
+            "opponentName": "Watford",
+            "opponentLogo": "https://crests.football-data.org/346.png",
+            "goalsFor": 2,
+            "goalsAgainst": 3,
+            "halfFor": 1,
+            "halfAgainst": 3,
+            "firstGoal": "against",
+            "firstGoalMinute": null
+          },
           {
             "fixtureId": 562006,
             "kickoff": "2026-12-11T20:00:00Z",
@@ -102958,21 +103108,6 @@
         },
         "matches": [
           {
-            "fixtureId": 562021,
-            "kickoff": "2026-12-18T20:00:00Z",
-            "competition": "ELC",
-            "venue": "home",
-            "opponent": "SHE",
-            "opponentName": "Sheffield Utd",
-            "opponentLogo": "https://crests.football-data.org/356.png",
-            "goalsFor": 2,
-            "goalsAgainst": 0,
-            "halfFor": 1,
-            "halfAgainst": 0,
-            "firstGoal": "for",
-            "firstGoalMinute": null
-          },
-          {
             "fixtureId": 562005,
             "kickoff": "2026-12-12T12:30:00Z",
             "competition": "ELC",
@@ -103104,6 +103239,21 @@
             "goalsAgainst": 1,
             "halfFor": 1,
             "halfAgainst": 1,
+            "firstGoal": null,
+            "firstGoalMinute": null
+          },
+          {
+            "fixtureId": 541251,
+            "kickoff": "2026-04-25T11:30:00Z",
+            "competition": "ELC",
+            "venue": "home",
+            "opponent": "IPS",
+            "opponentName": "Ipswich Town",
+            "opponentLogo": "https://crests.football-data.org/349.png",
+            "goalsFor": 0,
+            "goalsAgainst": 0,
+            "halfFor": 0,
+            "halfAgainst": 0,
             "firstGoal": null,
             "firstGoalMinute": null
           }
@@ -105250,6 +105400,21 @@
         },
         "matches": [
           {
+            "fixtureId": 565894,
+            "kickoff": "2026-12-18T19:30:00Z",
+            "competition": "BL1",
+            "venue": "home",
+            "opponent": "SVW",
+            "opponentName": "Bremen",
+            "opponentLogo": "https://crests.football-data.org/12.png",
+            "goalsFor": 2,
+            "goalsAgainst": 0,
+            "halfFor": 1,
+            "halfAgainst": 0,
+            "firstGoal": "for",
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 565891,
             "kickoff": "2026-12-13T16:30:00Z",
             "competition": "BL1",
@@ -105382,21 +105547,6 @@
             "halfFor": 1,
             "halfAgainst": 0,
             "firstGoal": "for",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 575372,
-            "kickoff": "2026-10-21T19:00:00Z",
-            "competition": "CL",
-            "venue": "home",
-            "opponent": "ARS",
-            "opponentName": "Arsenal",
-            "opponentLogo": "https://crests.football-data.org/57.png",
-            "goalsFor": 2,
-            "goalsAgainst": 2,
-            "halfFor": 1,
-            "halfAgainst": 1,
-            "firstGoal": null,
             "firstGoalMinute": null
           }
         ]
@@ -110248,6 +110398,21 @@
         },
         "matches": [
           {
+            "fixtureId": 564797,
+            "kickoff": "2026-12-19T13:00:00Z",
+            "competition": "PD",
+            "venue": "away",
+            "opponent": "SEV",
+            "opponentName": "Sevilla FC",
+            "opponentLogo": "https://crests.football-data.org/559.png",
+            "goalsFor": 0,
+            "goalsAgainst": 4,
+            "halfFor": 0,
+            "halfAgainst": 2,
+            "firstGoal": "against",
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 564785,
             "kickoff": "2026-12-12T20:00:00Z",
             "competition": "PD",
@@ -110380,21 +110545,6 @@
             "halfFor": 1,
             "halfAgainst": 1,
             "firstGoal": null,
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 564694,
-            "kickoff": "2026-09-19T16:30:00Z",
-            "competition": "PD",
-            "venue": "away",
-            "opponent": "CEL",
-            "opponentName": "Celta",
-            "opponentLogo": "https://crests.football-data.org/558.png",
-            "goalsFor": 0,
-            "goalsAgainst": 5,
-            "halfFor": 0,
-            "halfAgainst": 2,
-            "firstGoal": "against",
             "firstGoalMinute": null
           }
         ]
@@ -111896,6 +112046,21 @@
         },
         "matches": [
           {
+            "fixtureId": 564797,
+            "kickoff": "2026-12-19T13:00:00Z",
+            "competition": "PD",
+            "venue": "home",
+            "opponent": "SAN",
+            "opponentName": "Santander",
+            "opponentLogo": "https://crests.football-data.org/5335.png",
+            "goalsFor": 4,
+            "goalsAgainst": 0,
+            "halfFor": 2,
+            "halfAgainst": 0,
+            "firstGoal": "for",
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 564783,
             "kickoff": "2026-12-11T20:00:00Z",
             "competition": "PD",
@@ -112028,21 +112193,6 @@
             "halfFor": 1,
             "halfAgainst": 0,
             "firstGoal": "for",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 564690,
-            "kickoff": "2026-09-19T19:00:00Z",
-            "competition": "PD",
-            "venue": "home",
-            "opponent": "FCB",
-            "opponentName": "Barça",
-            "opponentLogo": "https://crests.football-data.org/81.png",
-            "goalsFor": 1,
-            "goalsAgainst": 3,
-            "halfFor": 1,
-            "halfAgainst": 1,
-            "firstGoal": null,
             "firstGoalMinute": null
           }
         ]
@@ -113638,6 +113788,21 @@
         },
         "matches": [
           {
+            "fixtureId": 562016,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "ELC",
+            "venue": "away",
+            "opponent": "MIL",
+            "opponentName": "Millwall",
+            "opponentLogo": "https://crests.football-data.org/384.png",
+            "goalsFor": 1,
+            "goalsAgainst": 1,
+            "halfFor": 1,
+            "halfAgainst": 1,
+            "firstGoal": null,
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 562001,
             "kickoff": "2026-12-12T15:00:00Z",
             "competition": "ELC",
@@ -113771,21 +113936,6 @@
             "halfAgainst": 2,
             "firstGoal": "against",
             "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 541261,
-            "kickoff": "2026-05-02T11:30:00Z",
-            "competition": "ELC",
-            "venue": "away",
-            "opponent": "SWA",
-            "opponentName": "Swansea",
-            "opponentLogo": "https://crests.football-data.org/72.png",
-            "goalsFor": 1,
-            "goalsAgainst": 3,
-            "halfFor": 0,
-            "halfAgainst": 0,
-            "firstGoal": null,
-            "firstGoalMinute": null
           }
         ]
       },
@@ -113797,6 +113947,21 @@
           "logo": "https://crests.football-data.org/346.png"
         },
         "matches": [
+          {
+            "fixtureId": 562024,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "ELC",
+            "venue": "home",
+            "opponent": "BOL",
+            "opponentName": "Bolton",
+            "opponentLogo": "https://crests.football-data.org/60.png",
+            "goalsFor": 3,
+            "goalsAgainst": 2,
+            "halfFor": 3,
+            "halfAgainst": 1,
+            "firstGoal": "for",
+            "firstGoalMinute": null
+          },
           {
             "fixtureId": 562004,
             "kickoff": "2026-12-12T12:30:00Z",
@@ -113930,21 +114095,6 @@
             "halfFor": 2,
             "halfAgainst": 0,
             "firstGoal": "for",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 541262,
-            "kickoff": "2026-05-02T11:30:00Z",
-            "competition": "ELC",
-            "venue": "home",
-            "opponent": "COV",
-            "opponentName": "Coventry City",
-            "opponentLogo": "https://crests.football-data.org/1076.png",
-            "goalsFor": 0,
-            "goalsAgainst": 4,
-            "halfFor": 0,
-            "halfAgainst": 2,
-            "firstGoal": "against",
             "firstGoalMinute": null
           }
         ]
@@ -115834,6 +115984,21 @@
         },
         "matches": [
           {
+            "fixtureId": 565894,
+            "kickoff": "2026-12-18T19:30:00Z",
+            "competition": "BL1",
+            "venue": "away",
+            "opponent": "FCB",
+            "opponentName": "Bayern",
+            "opponentLogo": "https://crests.football-data.org/5.png",
+            "goalsFor": 0,
+            "goalsAgainst": 2,
+            "halfFor": 0,
+            "halfAgainst": 1,
+            "firstGoal": "against",
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 565885,
             "kickoff": "2026-12-13T18:30:00Z",
             "competition": "BL1",
@@ -115966,21 +116131,6 @@
             "halfFor": 0,
             "halfAgainst": 0,
             "firstGoal": null,
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 565798,
-            "kickoff": "2026-09-12T16:30:00Z",
-            "competition": "BL1",
-            "venue": "away",
-            "opponent": "KOE",
-            "opponentName": "1. FC Köln",
-            "opponentLogo": "https://crests.football-data.org/1.png",
-            "goalsFor": 1,
-            "goalsAgainst": 1,
-            "halfFor": 0,
-            "halfAgainst": 1,
-            "firstGoal": "against",
             "firstGoalMinute": null
           }
         ]
@@ -120518,6 +120668,21 @@
         },
         "matches": [
           {
+            "fixtureId": 560695,
+            "kickoff": "2026-12-19T12:30:00Z",
+            "competition": "PL",
+            "venue": "home",
+            "opponent": "NEW",
+            "opponentName": "Newcastle",
+            "opponentLogo": "https://crests.football-data.org/67.png",
+            "goalsFor": 1,
+            "goalsAgainst": 4,
+            "halfFor": 1,
+            "halfAgainst": 1,
+            "firstGoal": null,
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 560691,
             "kickoff": "2026-12-12T15:00:00Z",
             "competition": "PL",
@@ -120635,21 +120800,6 @@
             "halfFor": 0,
             "halfAgainst": 1,
             "firstGoal": "against",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 560611,
-            "kickoff": "2026-10-17T14:00:00Z",
-            "competition": "PL",
-            "venue": "home",
-            "opponent": "LIV",
-            "opponentName": "Liverpool",
-            "opponentLogo": "https://crests.football-data.org/64.png",
-            "goalsFor": 1,
-            "goalsAgainst": 2,
-            "halfFor": 1,
-            "halfAgainst": 0,
-            "firstGoal": "for",
             "firstGoalMinute": null
           },
           {
