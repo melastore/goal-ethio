@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T10:56:21.210Z",
+  "generatedAt": "2026-12-26T16:52:34.335Z",
   "weekStart": "2026-12-21",
   "fixtures": [
     {
@@ -564,6 +564,21 @@
         },
         "matches": [
           {
+            "fixtureId": 560702,
+            "kickoff": "2026-12-26T12:30:00Z",
+            "competition": "PL",
+            "venue": "home",
+            "opponent": "LEE",
+            "opponentName": "Leeds United",
+            "opponentLogo": "https://crests.football-data.org/341.png",
+            "goalsFor": 2,
+            "goalsAgainst": 0,
+            "halfFor": 2,
+            "halfAgainst": 0,
+            "firstGoal": "for",
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 560687,
             "kickoff": "2026-12-13T16:30:00Z",
             "competition": "PL",
@@ -696,21 +711,6 @@
             "halfFor": 0,
             "halfAgainst": 1,
             "firstGoal": "against",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 560628,
-            "kickoff": "2026-10-31T20:00:00Z",
-            "competition": "PL",
-            "venue": "home",
-            "opponent": "FUL",
-            "opponentName": "Fulham",
-            "opponentLogo": "https://crests.football-data.org/63.png",
-            "goalsFor": 1,
-            "goalsAgainst": 1,
-            "halfFor": 1,
-            "halfAgainst": 0,
-            "firstGoal": "for",
             "firstGoalMinute": null
           }
         ]
@@ -2280,7 +2280,7 @@
       "leagueId": 39,
       "round": "Matchday 17",
       "kickoff": "2026-12-26T12:30:00Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "team": {
           "id": 58,
@@ -2627,14 +2627,23 @@
           "halfAway": 0
         }
       ],
-      "result": null
+      "result": {
+        "goalsHome": 2,
+        "goalsAway": 0,
+        "halfHome": 2,
+        "halfAway": 0,
+        "firstGoal": "home",
+        "firstGoalMinute": null,
+        "firstScorer": null,
+        "period": null
+      }
     },
     {
       "id": 562025,
       "leagueId": 40,
       "round": "Matchday 23",
       "kickoff": "2026-12-26T12:30:00Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "team": {
           "id": 60,
@@ -2956,14 +2965,23 @@
         ]
       },
       "h2h": [],
-      "result": null
+      "result": {
+        "goalsHome": 2,
+        "goalsAway": 1,
+        "halfHome": 0,
+        "halfAway": 0,
+        "firstGoal": null,
+        "firstGoalMinute": null,
+        "firstScorer": null,
+        "period": null
+      }
     },
     {
       "id": 562026,
       "leagueId": 40,
       "round": "Matchday 23",
       "kickoff": "2026-12-26T12:30:00Z",
-      "status": "scheduled",
+      "status": "finished",
       "home": {
         "team": {
           "id": 356,
@@ -3334,14 +3352,23 @@
           "halfAway": 0
         }
       ],
-      "result": null
+      "result": {
+        "goalsHome": 1,
+        "goalsAway": 0,
+        "halfHome": 1,
+        "halfAway": 0,
+        "firstGoal": "home",
+        "firstGoalMinute": null,
+        "firstScorer": null,
+        "period": null
+      }
     },
     {
       "id": 560705,
       "leagueId": 39,
       "round": "Matchday 17",
       "kickoff": "2026-12-26T15:00:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "team": {
           "id": 62,
@@ -3688,14 +3715,23 @@
           "halfAway": 1
         }
       ],
-      "result": null
+      "result": {
+        "goalsHome": 0,
+        "goalsAway": 2,
+        "halfHome": 0,
+        "halfAway": 1,
+        "firstGoal": "away",
+        "firstGoalMinute": null,
+        "firstScorer": null,
+        "period": "LIVE"
+      }
     },
     {
       "id": 560708,
       "leagueId": 39,
       "round": "Matchday 17",
       "kickoff": "2026-12-26T15:00:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "team": {
           "id": 63,
@@ -4066,14 +4102,23 @@
           "halfAway": 0
         }
       ],
-      "result": null
+      "result": {
+        "goalsHome": 0,
+        "goalsAway": 3,
+        "halfHome": 0,
+        "halfAway": 1,
+        "firstGoal": "away",
+        "firstGoalMinute": null,
+        "firstScorer": null,
+        "period": "LIVE"
+      }
     },
     {
       "id": 560709,
       "leagueId": 39,
       "round": "Matchday 17",
       "kickoff": "2026-12-26T15:00:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "team": {
           "id": 73,
@@ -4444,14 +4489,23 @@
           "halfAway": 0
         }
       ],
-      "result": null
+      "result": {
+        "goalsHome": 1,
+        "goalsAway": 0,
+        "halfHome": 1,
+        "halfAway": 0,
+        "firstGoal": "home",
+        "firstGoalMinute": null,
+        "firstScorer": null,
+        "period": "LIVE"
+      }
     },
     {
       "id": 560711,
       "leagueId": 39,
       "round": "Matchday 17",
       "kickoff": "2026-12-26T15:00:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "team": {
           "id": 349,
@@ -4798,7 +4852,16 @@
           "halfAway": 2
         }
       ],
-      "result": null
+      "result": {
+        "goalsHome": 0,
+        "goalsAway": 0,
+        "halfHome": 0,
+        "halfAway": 0,
+        "firstGoal": null,
+        "firstGoalMinute": null,
+        "firstScorer": null,
+        "period": "LIVE"
+      }
     },
     {
       "id": 562027,
@@ -12511,6 +12574,21 @@
         },
         "matches": [
           {
+            "fixtureId": 560702,
+            "kickoff": "2026-12-26T12:30:00Z",
+            "competition": "PL",
+            "venue": "away",
+            "opponent": "AVL",
+            "opponentName": "Aston Villa",
+            "opponentLogo": "https://crests.football-data.org/58.png",
+            "goalsFor": 0,
+            "goalsAgainst": 2,
+            "halfFor": 0,
+            "halfAgainst": 2,
+            "firstGoal": "against",
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 560692,
             "kickoff": "2026-12-19T15:00:00Z",
             "competition": "PL",
@@ -12628,21 +12706,6 @@
             "halfFor": 0,
             "halfAgainst": 1,
             "firstGoal": "against",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 560621,
-            "kickoff": "2026-10-25T16:30:00Z",
-            "competition": "PL",
-            "venue": "away",
-            "opponent": "SUN",
-            "opponentName": "Sunderland",
-            "opponentLogo": "https://crests.football-data.org/71.png",
-            "goalsFor": 0,
-            "goalsAgainst": 0,
-            "halfFor": 0,
-            "halfAgainst": 0,
-            "firstGoal": null,
             "firstGoalMinute": null
           },
           {
@@ -19706,6 +19769,21 @@
         },
         "matches": [
           {
+            "fixtureId": 560702,
+            "kickoff": "2026-12-26T12:30:00Z",
+            "competition": "PL",
+            "venue": "home",
+            "opponent": "LEE",
+            "opponentName": "Leeds United",
+            "opponentLogo": "https://crests.football-data.org/341.png",
+            "goalsFor": 2,
+            "goalsAgainst": 0,
+            "halfFor": 2,
+            "halfAgainst": 0,
+            "firstGoal": "for",
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 560701,
             "kickoff": "2026-12-21T20:00:00Z",
             "competition": "PL",
@@ -19838,21 +19916,6 @@
             "halfFor": 2,
             "halfAgainst": 2,
             "firstGoal": null,
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 560628,
-            "kickoff": "2026-10-31T20:00:00Z",
-            "competition": "PL",
-            "venue": "home",
-            "opponent": "FUL",
-            "opponentName": "Fulham",
-            "opponentLogo": "https://crests.football-data.org/63.png",
-            "goalsFor": 1,
-            "goalsAgainst": 1,
-            "halfFor": 1,
-            "halfAgainst": 0,
-            "firstGoal": "for",
             "firstGoalMinute": null
           }
         ]
@@ -25160,6 +25223,21 @@
         },
         "matches": [
           {
+            "fixtureId": 560702,
+            "kickoff": "2026-12-26T12:30:00Z",
+            "competition": "PL",
+            "venue": "away",
+            "opponent": "AVL",
+            "opponentName": "Aston Villa",
+            "opponentLogo": "https://crests.football-data.org/58.png",
+            "goalsFor": 0,
+            "goalsAgainst": 2,
+            "halfFor": 0,
+            "halfAgainst": 2,
+            "firstGoal": "against",
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 560692,
             "kickoff": "2026-12-19T15:00:00Z",
             "competition": "PL",
@@ -25277,21 +25355,6 @@
             "halfFor": 0,
             "halfAgainst": 1,
             "firstGoal": "against",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 560621,
-            "kickoff": "2026-10-25T16:30:00Z",
-            "competition": "PL",
-            "venue": "away",
-            "opponent": "SUN",
-            "opponentName": "Sunderland",
-            "opponentLogo": "https://crests.football-data.org/71.png",
-            "goalsFor": 0,
-            "goalsAgainst": 0,
-            "halfFor": 0,
-            "halfAgainst": 0,
-            "firstGoal": null,
             "firstGoalMinute": null
           },
           {
@@ -30394,6 +30457,21 @@
         },
         "matches": [
           {
+            "fixtureId": 560702,
+            "kickoff": "2026-12-26T12:30:00Z",
+            "competition": "PL",
+            "venue": "home",
+            "opponent": "LEE",
+            "opponentName": "Leeds United",
+            "opponentLogo": "https://crests.football-data.org/341.png",
+            "goalsFor": 2,
+            "goalsAgainst": 0,
+            "halfFor": 2,
+            "halfAgainst": 0,
+            "firstGoal": "for",
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 560701,
             "kickoff": "2026-12-21T20:00:00Z",
             "competition": "PL",
@@ -30526,21 +30604,6 @@
             "halfFor": 2,
             "halfAgainst": 2,
             "firstGoal": null,
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 560628,
-            "kickoff": "2026-10-31T20:00:00Z",
-            "competition": "PL",
-            "venue": "home",
-            "opponent": "FUL",
-            "opponentName": "Fulham",
-            "opponentLogo": "https://crests.football-data.org/63.png",
-            "goalsFor": 1,
-            "goalsAgainst": 1,
-            "halfFor": 1,
-            "halfAgainst": 0,
-            "firstGoal": "for",
             "firstGoalMinute": null
           }
         ]
@@ -42747,6 +42810,21 @@
         },
         "matches": [
           {
+            "fixtureId": 560702,
+            "kickoff": "2026-12-26T12:30:00Z",
+            "competition": "PL",
+            "venue": "home",
+            "opponent": "LEE",
+            "opponentName": "Leeds United",
+            "opponentLogo": "https://crests.football-data.org/341.png",
+            "goalsFor": 2,
+            "goalsAgainst": 0,
+            "halfFor": 2,
+            "halfAgainst": 0,
+            "firstGoal": "for",
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 560701,
             "kickoff": "2026-12-21T20:00:00Z",
             "competition": "PL",
@@ -42879,21 +42957,6 @@
             "halfFor": 2,
             "halfAgainst": 2,
             "firstGoal": null,
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 560628,
-            "kickoff": "2026-10-31T20:00:00Z",
-            "competition": "PL",
-            "venue": "home",
-            "opponent": "FUL",
-            "opponentName": "Fulham",
-            "opponentLogo": "https://crests.football-data.org/63.png",
-            "goalsFor": 1,
-            "goalsAgainst": 1,
-            "halfFor": 1,
-            "halfAgainst": 0,
-            "firstGoal": "for",
             "firstGoalMinute": null
           }
         ]
@@ -46708,6 +46771,21 @@
         },
         "matches": [
           {
+            "fixtureId": 560702,
+            "kickoff": "2026-12-26T12:30:00Z",
+            "competition": "PL",
+            "venue": "away",
+            "opponent": "AVL",
+            "opponentName": "Aston Villa",
+            "opponentLogo": "https://crests.football-data.org/58.png",
+            "goalsFor": 0,
+            "goalsAgainst": 2,
+            "halfFor": 0,
+            "halfAgainst": 2,
+            "firstGoal": "against",
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 560692,
             "kickoff": "2026-12-19T15:00:00Z",
             "competition": "PL",
@@ -46825,21 +46903,6 @@
             "halfFor": 0,
             "halfAgainst": 1,
             "firstGoal": "against",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 560621,
-            "kickoff": "2026-10-25T16:30:00Z",
-            "competition": "PL",
-            "venue": "away",
-            "opponent": "SUN",
-            "opponentName": "Sunderland",
-            "opponentLogo": "https://crests.football-data.org/71.png",
-            "goalsFor": 0,
-            "goalsAgainst": 0,
-            "halfFor": 0,
-            "halfAgainst": 0,
-            "firstGoal": null,
             "firstGoalMinute": null
           },
           {
@@ -80376,6 +80439,21 @@
         },
         "matches": [
           {
+            "fixtureId": 560702,
+            "kickoff": "2026-12-26T12:30:00Z",
+            "competition": "PL",
+            "venue": "home",
+            "opponent": "LEE",
+            "opponentName": "Leeds United",
+            "opponentLogo": "https://crests.football-data.org/341.png",
+            "goalsFor": 2,
+            "goalsAgainst": 0,
+            "halfFor": 2,
+            "halfAgainst": 0,
+            "firstGoal": "for",
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 560701,
             "kickoff": "2026-12-21T20:00:00Z",
             "competition": "PL",
@@ -80508,21 +80586,6 @@
             "halfFor": 2,
             "halfAgainst": 2,
             "firstGoal": null,
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 560628,
-            "kickoff": "2026-10-31T20:00:00Z",
-            "competition": "PL",
-            "venue": "home",
-            "opponent": "FUL",
-            "opponentName": "Fulham",
-            "opponentLogo": "https://crests.football-data.org/63.png",
-            "goalsFor": 1,
-            "goalsAgainst": 1,
-            "halfFor": 1,
-            "halfAgainst": 0,
-            "firstGoal": "for",
             "firstGoalMinute": null
           }
         ]
@@ -93061,6 +93124,21 @@
         },
         "matches": [
           {
+            "fixtureId": 560702,
+            "kickoff": "2026-12-26T12:30:00Z",
+            "competition": "PL",
+            "venue": "away",
+            "opponent": "AVL",
+            "opponentName": "Aston Villa",
+            "opponentLogo": "https://crests.football-data.org/58.png",
+            "goalsFor": 0,
+            "goalsAgainst": 2,
+            "halfFor": 0,
+            "halfAgainst": 2,
+            "firstGoal": "against",
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 560692,
             "kickoff": "2026-12-19T15:00:00Z",
             "competition": "PL",
@@ -93178,21 +93256,6 @@
             "halfFor": 0,
             "halfAgainst": 1,
             "firstGoal": "against",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 560621,
-            "kickoff": "2026-10-25T16:30:00Z",
-            "competition": "PL",
-            "venue": "away",
-            "opponent": "SUN",
-            "opponentName": "Sunderland",
-            "opponentLogo": "https://crests.football-data.org/71.png",
-            "goalsFor": 0,
-            "goalsAgainst": 0,
-            "halfFor": 0,
-            "halfAgainst": 0,
-            "firstGoal": null,
             "firstGoalMinute": null
           },
           {
@@ -98585,6 +98648,21 @@
         },
         "matches": [
           {
+            "fixtureId": 560702,
+            "kickoff": "2026-12-26T12:30:00Z",
+            "competition": "PL",
+            "venue": "home",
+            "opponent": "LEE",
+            "opponentName": "Leeds United",
+            "opponentLogo": "https://crests.football-data.org/341.png",
+            "goalsFor": 2,
+            "goalsAgainst": 0,
+            "halfFor": 2,
+            "halfAgainst": 0,
+            "firstGoal": "for",
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 560701,
             "kickoff": "2026-12-21T20:00:00Z",
             "competition": "PL",
@@ -98717,21 +98795,6 @@
             "halfFor": 2,
             "halfAgainst": 2,
             "firstGoal": null,
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 560628,
-            "kickoff": "2026-10-31T20:00:00Z",
-            "competition": "PL",
-            "venue": "home",
-            "opponent": "FUL",
-            "opponentName": "Fulham",
-            "opponentLogo": "https://crests.football-data.org/63.png",
-            "goalsFor": 1,
-            "goalsAgainst": 1,
-            "halfFor": 1,
-            "halfAgainst": 0,
-            "firstGoal": "for",
             "firstGoalMinute": null
           }
         ]
@@ -108283,6 +108346,21 @@
         },
         "matches": [
           {
+            "fixtureId": 560702,
+            "kickoff": "2026-12-26T12:30:00Z",
+            "competition": "PL",
+            "venue": "home",
+            "opponent": "LEE",
+            "opponentName": "Leeds United",
+            "opponentLogo": "https://crests.football-data.org/341.png",
+            "goalsFor": 2,
+            "goalsAgainst": 0,
+            "halfFor": 2,
+            "halfAgainst": 0,
+            "firstGoal": "for",
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 560701,
             "kickoff": "2026-12-21T20:00:00Z",
             "competition": "PL",
@@ -108415,21 +108493,6 @@
             "halfFor": 2,
             "halfAgainst": 2,
             "firstGoal": null,
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 560628,
-            "kickoff": "2026-10-31T20:00:00Z",
-            "competition": "PL",
-            "venue": "home",
-            "opponent": "FUL",
-            "opponentName": "Fulham",
-            "opponentLogo": "https://crests.football-data.org/63.png",
-            "goalsFor": 1,
-            "goalsAgainst": 1,
-            "halfFor": 1,
-            "halfAgainst": 0,
-            "firstGoal": "for",
             "firstGoalMinute": null
           }
         ]
@@ -130172,6 +130235,21 @@
         },
         "matches": [
           {
+            "fixtureId": 560702,
+            "kickoff": "2026-12-26T12:30:00Z",
+            "competition": "PL",
+            "venue": "away",
+            "opponent": "AVL",
+            "opponentName": "Aston Villa",
+            "opponentLogo": "https://crests.football-data.org/58.png",
+            "goalsFor": 0,
+            "goalsAgainst": 2,
+            "halfFor": 0,
+            "halfAgainst": 2,
+            "firstGoal": "against",
+            "firstGoalMinute": null
+          },
+          {
             "fixtureId": 560692,
             "kickoff": "2026-12-19T15:00:00Z",
             "competition": "PL",
@@ -130289,21 +130367,6 @@
             "halfFor": 0,
             "halfAgainst": 1,
             "firstGoal": "against",
-            "firstGoalMinute": null
-          },
-          {
-            "fixtureId": 560621,
-            "kickoff": "2026-10-25T16:30:00Z",
-            "competition": "PL",
-            "venue": "away",
-            "opponent": "SUN",
-            "opponentName": "Sunderland",
-            "opponentLogo": "https://crests.football-data.org/71.png",
-            "goalsFor": 0,
-            "goalsAgainst": 0,
-            "halfFor": 0,
-            "halfAgainst": 0,
-            "firstGoal": null,
             "firstGoalMinute": null
           },
           {
