@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T04:22:12.049Z",
+  "generatedAt": "2027-01-02T11:48:09.901Z",
   "weekStart": "2026-12-28",
   "fixtures": [
     {
@@ -15368,7 +15368,7 @@
       "leagueId": 135,
       "round": "Matchday 17",
       "kickoff": "2027-01-02T11:30:00Z",
-      "status": "scheduled",
+      "status": "live",
       "home": {
         "team": {
           "id": 104,
@@ -15739,7 +15739,16 @@
           "halfAway": 1
         }
       ],
-      "result": null
+      "result": {
+        "goalsHome": 0,
+        "goalsAway": 0,
+        "halfHome": null,
+        "halfAway": null,
+        "firstGoal": null,
+        "firstGoalMinute": null,
+        "firstScorer": null,
+        "period": "LIVE"
+      }
     },
     {
       "id": 560730,
